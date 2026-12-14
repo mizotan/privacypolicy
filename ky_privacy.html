@@ -5,155 +5,143 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>КУПУЯЛУУЛУК САЯСАТЫ (Кыргызча/English) - Bonsai Project</title>
     <style>
-        body { font-family: 'Courier New', Courier, monospace, sans-serif; background-color: #000000; color: #00ff33; padding: 20px; margin: 0; line-height: 1.6; } 
-        .container { max-width: 650px; margin: 0 auto; } 
-        .back-link a { color: #00ff33; text-decoration: none; font-weight: bold; } 
-        .policy { font-size: 13px; color: #00cc22; } 
-        .policy h2 { font-size: 18px; border-bottom: 1px solid #00ff33; padding-bottom: 5px; color: #00ff33; text-shadow: 0 0 4px #00ff33; } 
-        .policy h3 { font-size: 14px; margin-top: 20px; color: #00ff33; } 
-        .policy a { color: #00ff33; text-decoration: underline; }
-        hr { border: 0; border-top: 1px dashed #00cc22; margin: 30px 0; }
-        /* 🟢 ベクタースキャン色の発光スクロールバー */
-        ::-webkit-scrollbar {
-          width: 8px;
-          background: #000000;
-        }
-        ::-webkit-scrollbar-track {
-          background: #000000;
-          border-left: 1px solid rgba(0, 255, 0, 0.2);
-        }
-        ::-webkit-scrollbar-thumb {
-          background: #008800;
-          border-radius: 4px;
-          box-shadow: 0 0 6px rgba(0, 255, 0, 0.6);
-          border: 1px solid #00FF00;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-          background: #00FF00;
-          box-shadow: 0 0 10px rgba(0, 255, 0, 0.9);
-        }
+        body { font-family: 'Courier New', Courier, monospace, sans-serif; background-color: #000000; color: #00ff33; padding: 20px; margin: 0; line-height: 1.7; }
+        .container { max-width: 680px; margin: 0 auto; }
+        .back-link { margin-bottom: 16px; display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; }
+        .back-link a { color: #00ff33; text-decoration: none; font-weight: bold; }
+        .back-link a:hover { text-decoration: underline; text-shadow: 0 0 4px #00ff33; }
+        .policy { font-size: 13px; color: #00cc22; }
+        .policy h2 { font-size: 18px; border-bottom: 1px solid #00ff33; padding-bottom: 6px; color: #00ff33; text-shadow: 0 0 4px #00ff33; margin-top: 24px; }
+        .policy h3 { font-size: 14px; margin-top: 22px; color: #00ff33; }
+        .policy a, .policy a:visited, .policy a:hover, .policy a:active { color: #00ff33; text-decoration: underline; }
+        .policy ul { padding-left: 22px; }
+        .policy li { margin-bottom: 8px; }
+        .info-box { background-color: rgba(0, 255, 51, 0.05); border: 1px solid #008800; padding: 12px 16px; border-radius: 4px; margin: 14px 0 20px 0; color: #00ff33; }
+        .info-box p { margin: 4px 0; }
+        .app-list { background-color: rgba(0, 255, 51, 0.05); border: 1px solid #008800; padding: 12px 16px 12px 34px; border-radius: 4px; margin: 10px 0 18px 0; }
+        .app-list li { margin-bottom: 5px; color: #00ff33; }
+        table.legal-table { width: 100%; border-collapse: collapse; margin: 14px 0 24px 0; font-size: 12.5px; }
+        table.legal-table th, table.legal-table td { border: 1px solid #008800; padding: 9px 10px; text-align: left; vertical-align: top; }
+        table.legal-table th { width: 32%; background-color: rgba(0, 255, 51, 0.08); color: #00ff33; font-weight: bold; }
+        table.legal-table td { color: #00cc22; }
+        hr { border: 0; border-top: 1px dashed #00cc22; margin: 32px 0; }
+        .meta-date { margin-top: 18px; color: #00ff33; font-weight: bold; }
+        .language-selection { margin-top: 40px; padding-top: 20px; border-top: 1px dashed #00cc22; }
+        .language-selection h3 { font-size: 14px; color: #00ff33; margin-bottom: 15px; }
+        .lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; font-size: 12px; }
+        .lang-grid a { color: #00ff33; text-decoration: none; padding: 4px 0; display: inline-block; }
+        .lang-grid a:hover { text-decoration: underline; text-shadow: 0 0 4px #00ff33; }
+        ::-webkit-scrollbar { width: 8px; background: #000000; }
+        ::-webkit-scrollbar-track { background: #000000; border-left: 1px solid rgba(0, 255, 0, 0.2); }
+        ::-webkit-scrollbar-thumb { background: #008800; border-radius: 4px; box-shadow: 0 0 6px rgba(0, 255, 0, 0.6); border: 1px solid #00FF00; }
+        ::-webkit-scrollbar-thumb:hover { background: #00FF00; box-shadow: 0 0 10px rgba(0, 255, 0, 0.9); }
     </style>
 </head>
 <body>
 <div class="container">
-    <div class="back-link"><a href="index.html">◀ RETURN TO HOME</a></div>
+    <div class="back-link"><a href="index.html">◀ RETURN TO HOME</a><a href="ja_privacy.html">🇯🇵 日本語（正文 / Authoritative）</a><a href="https://mizotan.github.io/bonsaiproject/legal.html">⚖️ LEGAL PORTAL</a></div>
     <div class="policy">
         <h2>КУПУЯЛУУЛУК САЯСАТЫ (Кыргызча)</h2>
-        <p>Bonsai Project / 盆栽企画 («биз») биз тарабынан иштелип чыккан жана сунушталган бардык смартфон тиркемелеринде («Тиркемелер») колдонуучулардын маалыматын иштетүү боюнча ушул Купуялуулук саясатын белгилейт. (※Тиешелүү тиркемелердин конкреттүү тизмеси үчүн <a href="index.html">башкы бетти</a> караңыз).</p>
-        
-        <h3>1. Чогултулган маалыматтар жана максаты</h3>
+        <p>Bonsai Project / 盆栽企画 («биз», «бизди» же «биздин») жарнамалар жана колдонмо ичиндеги сатып алуулар камтылган смартфон колдонмолорубузда («Колдонмолор») колдонуучу маалыматтарын иштетүү боюнча ушул Купуялуулук саясатын («Саясат») белгилейт. Ушул Саясат камтыган Колдонмолордун так тизмесин <a href="https://mizotan.github.io/bonsaiproject/legal.html">Укуктук порталыбыздан</a> көрүңүз.</p>
+
+        <h3>1. Колдонуу чөйрөсү жана үстөмдүк кылган тил</h3>
+        <p>Ушул Саясат Колдонмолордун бардык колдонуучуларына колдонулат. <a href="ja_privacy.html">Ушул Саясаттын жапон тилиндеги версиясы</a> расмий жана милдеттүү текст болуп саналат. Жапон версиясы менен кандайдыр бир котормонун ортосунда карама-каршылык же чечмелөө айырмасы болгон учурда, бардык жагынан жапон версиясы үстөмдүк кылат.</p>
+
+        <h3>2. Биз тарабынан маалымат чогултуу жана үчүнчү жактарга берүү</h3>
+        <p>Биз сизди түздөн-түз аныктаган аты-жөнүңүз, дарегиңиз же байланыш маалыматтарыңыз сыяктуу эч кандай маалыматты өз серверлерибизде түз чогултпайбыз, албайбыз жана сактабайбыз. Биздин Колдонмолор аккаунт каттоону талап кылбайт, ал эми түзмөгүңүздө жергиликтүү сакталган медиа файлдарды же колдонмо маалыматтарын каалаган убакта өзүңүз башкарып, өчүрө аласыз.</p>
+        <p>Мыйзам тарабынан талап кылынган учурлардан тышкары, биз түздөн-түз алган жеке маалыматтарды үчүнчү жактар менен бөлүшпөйбүз жана аларга бербейбиз. (Жарнама, төлөмдөр жана аналитика үчүн үчүнчү тарап SDK-лары тарабынан маалыматтарды автоматтык чогултуу жана жөнөтүү жөнүндө 4 жана 7-бөлүмдөрдү караңыз.)</p>
+
+        <h3>3. Түзмөк уруксаттары, ЖИ функциялары жана колдонуучулар аралык байланыш (тиешелүү Колдонмолордо гана)</h3>
         <ul>
-            <li><strong>Түзмөктүн идентификаторлору (Жарнамасы бар тиркемелер гана):</strong> Жарнамаларды көрсөткөн Тиркемелерде үчүнчү тараптын жарнама кызматтарынын (мисалы, Google AdMob) SDK'лары жекелештирилген жарнамаларды көрсөтүү жана натыйжалуулукту өлчөө үчүн жарнама идентификаторлорун (мисалы, AAID) жана түзмөк тууралуу маалыматты автоматтык түрдө чогултушу мүмкүн. Бул маалыматтар сиздин ким экениңизди аныктабайт.</li>
-            <li><strong>Камера жана микрофон уруксаттары (Тиешелүү функциялары бар тиркемелер гана):</strong> Камера же микрофон функцияларын камтыган Тиркемелерде бул уруксаттар тиркеменин ичинде видеону талдоо, атайын эффекттер жана видео/аудио жаздыруу үчүн гана колдонулат. Бул функцияларды талап кылбаган Тиркемелер сиздин камераңызга же микрофонуңузга эч качан кирбейт. Чогултулган бардык маалыматтар сиздин түзмөгүңүздө гана (жергиликтүү) иштетилет жана биздин серверлерге эч качан жөнөтүлбөйт, чогултулбайт же сакталбайт.</li>
+            <li><strong>Камера жана микрофон уруксаттары:</strong> Камера же микрофон функциялары бар Колдонмолордо бул уруксаттар колдонмо ичиндеги видео талдоо, атайын эффекттер жана жаздыруу үчүн гана колдонулат. Бул функцияларга муктаж болбогон Колдонмолор камераңызга же микрофонуңузга кирбейт.</li>
+            <li><strong>ЖИ жана машиналык окутуу функциялары:</strong> MediaPipe сыяктуу машиналык окутуу же ЖИ технологияларын колдонгон Колдонмолордо киргизилген маалыматтар (камера сүрөттөрү, видео, аудио, текст) функцияны көрсөтүү үчүн зарыл болгон көлөмдө түзмөгүңүздө талданып, иштетилиши мүмкүн. Толугу менен түзмөктө иштетилген функцияларда киргизилген маалыматтар жана жыйынтыктар биздин серверлерге жөнөтүлбөйт. Эгер маалыматтарды тышкы серверлерде иштеткен булуттук ЖИ функциясын сунуштасак, жөнөтүлгөн маалыматтар, алуучу жана максат тууралуу колдонмодо же ушул Саясатта алдын ала маалымдайбыз.</li>
+            <li><strong>Колдонуучулар аралык байланыш жана бөлүшүү функциялары:</strong> Колдонуучуларга интернет же түзмөктүн байланыш функциялары (Wi-Fi, Bluetooth, жакын аралыктагы байланыш же ОС бөлүшүү сыяктуу) аркылуу маалымат алмашууга же бөлүшүүгө мүмкүндүк берген Колдонмолордо маалыматтар колдонуучунун өз аракетинин негизинде берилиши мүмкүн. Биз мындай бөлүшүлгөн маалыматтарды серверлерибизде туруктуу сактабайбыз. Бөлүшүү функцияларын колдонууда жеке же купуя маалыматты кокусунан жөнөтүүдөн сак болуңуз.</li>
         </ul>
-        
-        <h3>2. Маалыматтарды бөлүшүү, шифрлөө жана өчүрүү</h3>
-        <ul>
-            <li><strong>Үчүнчү тараптар менен бөлүшүү:</strong> Мыйзам тарабынан талап кылынган учурларды кошпогондо, биз алынган жеке маалыматтарды үчүнчү тараптарга бербейбиз же бөлүшпөйбүз.</li>
-            <li><strong>Маалыматтардын коопсуздугу:</strong> Жарнамалык SDK'лар аркылуу берилүүчү маалыматтар ар бир провайдердин спецификацияларына ылайык коопсуз байланыш протоколдору (мисалы, HTTPS) аркылуу шифрленип жөнөтүлөт.</li>
-            <li><strong>Маалыматтарды өчүрүү:</strong> Биздин Тиркемелер аккаунтту каттоону талап кылбайт жана биздин серверлерде колдонуучунун эч кандай маалыматын сактабайт. Түзмөктө сакталган медиа файлдарды же тиркеме маалыматтарын колдонуучу каалаган убакта өзү башкара жана өчүрө алат.</li>
-        </ul>
-        
-        <h3>3. Жоопкерчиликтен баш тартуу</h3>
-        <p>Биздин Тиркемелерди колдонуудан келип чыккан кандайдыр бир зыян же ыңгайсыздыктар үчүн биз эч кандай жоопкерчилик тартпайбыз. Бардык Тиркемелер көңүл ачуу жана визуалдык эффекттер максатында гана берилет.</p>
-        
-        <h3>4. Байланыш</h3>
-        <p>Суроолор же кайрылуулар боюнча биз менен байланышыңыз: bonsai.project.2026@gmail.com</p>
 
-        <hr style="margin: 30px 0; border: 0; border-top: 1px solid #00ff33;">
+        <h3>4. Жарнама, аналитика жана колдонмо ичиндеги сатып алуулар үчүн үчүнчү тарап SDK-лары (тиешелүү Колдонмолордо гана)</h3>
+        <p>Жарнама көрсөтүү (баннерлер, ортолук жарнамалар жана функцияларды убактылуу ачкан сыйлыктуу жарнамаларды кошкондо), колдонмонун сапатын жакшыртуу, каталарды оңдоо, статистикалык талдоо жүргүзүү жана колдонмо ичиндеги сатып алууларды иштетүү үчүн Колдонмолорубуз Google LLC жана башка провайдерлердин үчүнчү тарап SDK-ларын (Google AdMob, Google Play Billing жана Firebase сыяктуу) колдонушу мүмкүн.</p>
+        <p>Бул үчүнчү тарап SDK-лары жарнама көрсөтүү жана өлчөө, алдамчылыктын алдын алуу, каталарды талдоо жана төлөмдөрдү иштетүү үчүн жарнама идентификаторлорун (мис., AAID), түзмөк жана колдонмо маалыматын, колдонуу статистикасын, иштөө журналдарын, бузулуу маалыматтарын жана диагностикалык маалыматты автоматтык түрдө чогултуп, жөнөтүшү мүмкүн. SDK аркылуу берилген маалыматтар өткөрүү учурунда HTTPS сыяктуу коопсуз протоколдор менен шифрленет.</p>
+        <p>Үчүнчү тарап SDK-лары ички деңгээлде чогулткан жана колдонгон так ыкмаларды жана маалымат элементтерин толук текшере же көзөмөлдөй албагандыктан, мындай иштетүү ар бир провайдердин жарыяланган купуялуулук саясаты жана маалымат ачуу документтери менен жөнгө салынат (7-бөлүмдөгү расмий шилтемелерди караңыз).</p>
+        <p>Жекелештирилген жарнаманы түзмөгүңүздүн жөндөөлөрүнөн өчүрө аласыз (Жөндөөлөр &gt; Google &gt; Жарнама). Түзмөктүн же платформанын купуялуулук жөндөөсү (мис., көзөмөлдөөдөн баш тартуу) аныкталса, биз аны урматтайбыз жана маалымат чогултууну ошого жараша чектейбиз.</p>
+        <p>Колдонмо ичиндеги сатып алуулары бар Колдонмолордо биз <strong>бир жолку, сарпталбаган сатып алууларды гана</strong> (мисалы, жарнаманы алып салуу же функцияларды ачуу) сунуштайбыз; кайталануучу жазылууларды, автоматтык узартууларды же кокустук gacha түрүндөгү акы төлөнүүчү механикаларды сунуштабайбыз. Төлөм статусу сатып алууларды аяктоо, сатып алуу тарыхын жана лицензияларды текшерүү, сатып алууларды калыбына келтирүү жана кайтарууларды же жокко чыгарууларды текшерүү үчүн Google Play Billing аркылуу иштетилет. Тастыкталган сатып алуу статусу жарнамасыз режим жана ачылган функциялар оффлайнда да жеткиликтүү болушу үчүн түзмөгүңүздө жергиликтүү кэштелет (мис., жергиликтүү сактагычта) жана Колдонмо онлайн режиминде ишке киргенде же улантылганда Google Play менен автоматтык түрдө синхрондолот. Жарнаманы алып салуу сатып алуусу активдүү болгон учурда жарнама көрсөтүлбөйт. Биз эч качан сиздин кредиттик картаңыздын же банк эсебиңиздин маалыматтарын түз албайбыз жана сактабайбыз.</p>
 
-        <h3>■ Кошумча жоболор</h3>
-        <p>Төмөнкү жоболор жогорудагы бөлүмдөрдү толуктайт жана тиешелүү функцияларды камтыган Тиркемелерге гана тиешелүү.</p>
+        <h3>5. Европа экономикалык аймагындагы (ЕЭА) жана Улуу Британиядагы колдонуучулар</h3>
+        <p>ЕЭА жана Улуу Британияда жашаган колдонуучулар үчүн жарнама көрсөтүүгө жана маалымат иштетүүгө макулдукту колдонулуучу маалыматтарды коргоо мыйзамдарына (мисалы, GDPR), анын ичинде Google User Messaging Platform (UMP) SDK же окшош куралдар аркылуу башкарабыз. Макулдугуңузду Колдонмодо же түзмөк жөндөөлөрүндө каалаган убакта кайтарып ала же өзгөртө аласыз.</p>
 
-        <h3>5. Колдонуу статистикасы жана төлөмдөрдү башкаруу боюнча кошумча (Тиешелүү тиркемелер гана)</h3>
-        <p>Жарнамаларды көрсөткөн Тиркемелерде биздин үчүнчү тараптын жарнамалык кызмат көрсөтүүчүсү Google LLC'нин (Google AdMob) SDK'сы жарнама идентификаторлорун (мисалы, AAID) жана түзмөк маалыматын автоматтык түрдө чогултушу мүмкүн. Мындан тышкары, тиркеменин сапатын жакшыртуу, каталарды оңдоо жана колдонууга статистикалык талдоо жүргүзүү үчүн биз Google тарабынан берилген маалымат чогултуу модулдары (мисалы, Firebase) аркылуу тиркеменин иштөө журналдарын жана бузулуу маалыматтарын чогултушубуз мүмкүн. Бул маалыматтар сиздин аты-жөнүңүз же байланыш маалыматтарыңыз сыяктуу сизди түздөн-түз аныктаган маалыматтар менен байланыштырылбайт жана жарнамаларды көрсөтүү, ошондой эле тиркеменин иштешин өлчөө жана жакшыртуу максатында гана колдонулат.</p>
-        <p>Сиз түзмөгүңүздүн жөндөөлөрү аркылуу (Жөндөөлөр &gt; Google &gt; Жарнамалар) жекелештирилген жарнамаларды өчүрө аласыз. Эгерде сиздин түзмөгүңүз же платформаңыз тарабынан сунушталган купуялуулукту коргоо жөндөөсү (мисалы, көзөмөлдөөгө тыюу салуу жөндөөсү) аныкталса, биз ал жөндөөнү сыйлайбыз жана маалымат чогултууну тиешелүү түрдө чектейбиз. Толук маалымат алуу үчүн Google'дун Купуялуулук саясатын караңыз.</p>
-        <p>Колдонмо ичиндеги сатып алууларды (жарнаманы өчүрүү же функцияларды ачуу сыяктуу бир жолку, сарпталбаган сатып алуулар) сунуштаган Колдонмолордо биз сатып алууларды иштетүү, сатып алуу тарыхын жана лицензияларды текшерүү, сатып алууларды калыбына келтирүү жана акчаны кайтаруу же жокко чыгаруу абалын текшерүү үчүн Google Play төлөм системасы (Google Play Billing) аркылуу төлөм статусу тууралуу маалыматты иштетебиз. Ырасталган сатып алуу статусу жарнамасыз режим жана ачылган функциялар оффлайн режиминде да жеткиликтүү болушу үчүн түзмөгүңүздө жергиликтүү түрдө (мисалы, жергиликтүү сактагычта) кэштелет жана онлайн учурунда Колдонмону ишке киргизгенде же улантканда Google Play менен автоматтык түрдө шайкештештирилет. Жарнамасыз сатып алуу активдүү болуп турганда жарнама көрсөтүлбөйт. Биз сиздин кредиттик картаңыз же банк эсебиңиз тууралуу маалыматты эч качан түз албайбыз жана сактабайбыз.</p>
+        <h3>6. Тышкы кызматтардагы жана алардын саясаттарындагы өзгөрүүлөр</h3>
+        <p>Биз колдонгон ЖИ технологиялары, SDK-лар, жарнама, төлөм, аналитика жана башка тышкы кызматтар боюнча провайдер спецификацияларды, функцияларды, чогултуу/жөнөтүү ыкмаларын, шарттарды же купуялуулук саясатын жаңыртканда маалымат иштетүү тартиби өзгөрүшү мүмкүн. Биз провайдерлердин ачык маалыматын жана Колдонмолорубуздун ишке ашырылышын карап чыгабыз, олуттуу өзгөрүү болгон учурда ушул Саясатты, колдонмо ичиндеги түшүндүрмөлөрдү жана платформа билдирүүлөрүн жаңыртып, зарыл билдирүүлөрдү беребиз же макулдук сурайбыз. Зарыл кадамдар күчүнө кирүү күнүнө чейин бүтпөсө, тиешелүү функцияны токтото турушубуз же чектешибиз мүмкүн.</p>
 
-        <h3>6. AI технологиясын колдонгон функцияларда маалыматтарды иштетүү (Тиешелүү тиркемелер гана)</h3>
-        <p>MediaPipe сыяктуу машиналык окутуу же жасалма интеллект (AI) технологияларын колдонгон функциялары бар Тиркемелерде биз функцияны камсыз кылуу үчүн зарыл болгон деңгээлде камерадагы сүрөттөр, видео, аудио жана текст сыяктуу киргизилген маалыматтарды түзмөгүңүздүн ичинде талдап жана иштетишибиз мүмкүн.</p>
-        <p>Толугу менен сиздин түзмөгүңүздө иштетилген функциялар үчүн киргизилген сүрөттөр, видео, аудио жана талдоо натыйжалары биздин серверлерге жөнөтүлбөйт. Бирок, колдонулган SDK'лардын же тышкы кызматтардын спецификацияларына жараша функцияны камсыз кылуу, моделдерди жаңыртуу, иштөө натыйжалуулугун өлчөө жана каталарды талдоо сыяктуу максаттар үчүн түзмөк маалыматы, тиркеме маалыматы, колдонуу статистикасы, диагностикалык маалыматтар ж.б. кызмат көрсөтүүчүгө жөнөтүлүшү мүмкүн.</p>
-        <p>Эгерде биз булутка негизделген (cloud-based) AI кызматын же ушул сыяктууларды колдонгон жана киргизилген маалыматтардын баарын же бир бөлүгүн тышкы серверде иштеткен функцияны сунуштасак, жөнөтүлө турган маалыматтар, алуучу жана колдонуу максаты сыяктуу зарыл маалыматтарды тиркеме ичиндеги түшүндүрмөлөр же ушул Саясат аркылуу алдын ала беребиз.</p>
-        <p>Маалыматтарды иштетүүнүн иш жүзүндөгү көлөмү ар бир Тиркеменин функцияларына, технологияларына жана жөндөөлөрүнө жараша өзгөрүп турат.</p>
-
-        <h3>7. Европа экономикалык аймагынын (EEA) жана Улуу Британиянын (UK) колдонуучулары</h3>
-        <p>EEA жана Улуу Британияда жашаган колдонуучулар үчүн биз Google User Messaging Platform (UMP) SDK же ушул сыяктуу куралдарды колдонуу менен, колдонуудагы маалыматтарды коргоо мыйзамдарына (мисалы, GDPR) ылайык жарнамаларды жеткирүү жана маалыматтарды иштетүү үчүн макулдукту башкарабыз. Сиз макулдугуңузду каалаган убакта тиркеме же түзмөгүңүздүн жөндөөлөрү аркылуу кайтарып алсаңыз же өзгөртсөңүз болот.</p>
-
-        <h3>8. Тышкы кызматтардын спецификацияларынын жана саясаттарынын өзгөрүшү</h3>
-        <p>Биз колдонгон AI технологиялары, SDK'лар, жарнама кызматтары, аналитика кызматтары жана башка тышкы кызматтар үчүн провайдер өзүнүн спецификацияларын, функцияларын, маалыматтарды чогултуу, иштетүү же берүү ыкмаларын, тейлөө шарттарын же купуялуулук саясатын өзгөрткөндө маалыматты иштетүү тартиби өзгөрүшү мүмкүн.</p>
-        <p>Биз колдонгон тышкы кызматтардын ачык маалыматтарын, ошондой эле Тиркемелерибиздин ишке ашырылышын текшерип турабыз. Эгерде сиздин маалыматыңызды иштетүүдө олуттуу өзгөрүү болсо, биз зарылчылыкка жараша ушул Саясатты, тиркеме ичиндеги түшүндүрмөлөрдү жана ар бир платформадагы маалыматтарды ачыктоо маалыматын жаңыртабыз. Ошондой эле колдонуудагы мыйзамдар жана платформа эрежелери талап кылгандай билдирүүлөрдү беребиз, макулдук алабыз жана башка чараларды көрөбүз.</p>
-        <p>Эгерде тышкы кызматтагы өзгөрүү колдонуучулардан жаңы түшүндүрмөлөрдү же макулдукту талап кылса, тиешелүү функцияны сунуштоодон мурун зарыл кадамдарды жасайбыз. Эгерде өзгөртүлгөн тартип күчүнө киргенге чейин зарыл кадамдарды аяктай албасак, функцияны убактылуу токтотушубуз же чектешибиз мүмкүн.</p>
-        <p>Маалыматтар тышкы кызматтар тарабынан кантип иштетилери тууралуу ар бир провайдер жарыялаган материалдарды караңыз:</p>
+        <h3>7. Тышкы кызматтардын расмий саясаттары жана маалымат ачуу документтери</h3>
+        <p>Тышкы провайдерлер маалыматты кантип иштетери тууралуу толук маалымат алуу үчүн алардын расмий материалдарын караңыз:</p>
         <ul>
             <li>Google Купуялуулук саясаты: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
-            <li>Google AdMob (Google Mobile Ads SDK) маалыматтарды ачыктоо: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+            <li>Google AdMob маалымат ачуу (Google Mobile Ads SDK): <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
             <li>Firebase купуялуулук маалыматы: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
         </ul>
-        <p>Бул тышкы материалдар ар бир провайдер маалыматты кантип иштетерин сүрөттөйт. Биздин Тиркемелерде маалыматтарды чогултуу, колдонуу, берүү жана бөлүшүү ушул Саясат жана тиешелүү учурларда тиркеме ичиндеги түшүндүрмөлөр менен жөнгө салынат.</p>
 
-        <h3>9. Бул Купуялуулук саясатын өзгөртүү</h3>
-        <p>Биз мыйзамдардын же Тиркеменин спецификацияларынын өзгөрүшүнө байланыштуу зарылчылыкка жараша бул Саясатты кайра карап чыгышыбыз мүмкүн. Эгерде олуттуу өзгөртүүлөрдү киргизсек, колдонуучуларга тиркеме же веб-сайтыбыз аркылуу кабарлайбыз. Кайра каралган Саясат тиркемеде же веб-сайтта жарыяланган учурдан тартып же көрсөтүлгөн күчүнө кирүү күнүнөн тартып күчүнө кирет.</p>
-        <p>Акыркы жаңыртуу / Күчүнө кирген күнү: 2026-жылдын 7-декабры</p>
-        
+        <h3>8. Ушул Купуялуулук саясатына өзгөртүүлөр</h3>
+        <p>Мыйзамдар же Колдонмо спецификациялары өзгөргөндө ушул Саясатты зарылчылыкка жараша кайра карап чыгышыбыз мүмкүн. Олуттуу өзгөрүүлөр тууралуу колдонуучуларга Колдонмо же веб-сайтыбыз аркылуу алдын ала кабарлайбыз. Жаңыртылган Саясат жарыяланган учурдан же көрсөтүлгөн күчүнө кирүү күнүнөн тартып күчүнө кирет.</p>
+
+        <h3>9. Оператор жөнүндө маалымат, байланыш жана байланыштуу саясаттар</h3>
+        <div class="info-box">
+            <p><strong>Оператор / Сатуучу:</strong> Bonsai Project / 盆栽企画</p>
+            <p><strong>Байланыш e-mail:</strong> <a href="mailto:bonsai.project.2026@gmail.com">bonsai.project.2026@gmail.com</a></p>
+            <p><strong>Камтылган Колдонмолор жана мыйзамдуу маалыматтар:</strong> <a href="https://mizotan.github.io/bonsaiproject/legal.html">Укуктук портал</a> (<a href="https://mizotan.github.io/bonsaiproject/legal.html#tokushoho">Япониянын Атайын коммерциялык бүтүмдөр жөнүндө мыйзамы</a>)</p>
+            <p><strong>Тейлөө шарттары:</strong> <a href="https://mizotan.github.io/terms/ky_terms.html">Тейлөө шарттары (Кыргызча)</a> / <a href="https://mizotan.github.io/terms/">Бардык тилдер</a></p>
+        </div>
+        <p class="meta-date">Бекитилген күнү: 2026-жылдын 16-октябры / Акыркы жаңыртуу жана күчүнө кирүү күнү: 2026-жылдын 14-декабры</p>
         <hr>
-
         <h2>PRIVACY POLICY (English)</h2>
-        <p>Bonsai Project / 盆栽企画 ("we") sets forth this Privacy Policy regarding the handling of user information across all applications ("Apps") developed and provided by us. (For the specific list of target applications, please refer to the <a href="index.html">main page</a>).</p>
+        <p>Bonsai Project / 盆栽企画 ("we," "us," or "our") sets forth this Privacy Policy ("Policy") regarding the handling of user information across our ad-supported and in-app-purchase-enabled smartphone applications ("Apps"). For the specific list of Apps covered by this Policy, please refer to our <a href="https://mizotan.github.io/bonsaiproject/legal.html">Legal Portal</a>.</p>
 
-        <h3>1. Information Collection and Purpose</h3>
+        <h3>1. Applicability and Governing Language</h3>
+        <p>This Policy applies to all users of the Apps. The <a href="ja_privacy.html">Japanese version of this Policy</a> is the authoritative version. If there is any inconsistency or difference in interpretation between the Japanese version and any translated version, the Japanese version shall prevail in all respects.</p>
+
+        <h3>2. Information Collection by Us and Third-Party Sharing</h3>
+        <p>We do not directly collect, obtain, or store on our own servers any information that directly identifies you, such as your name, address, or contact details. Our Apps do not require account registration, and media files or app data stored locally on your device can be managed and deleted by you at any time.</p>
+        <p>Except as required by law, we do not share or provide any personal information directly obtained by us to third parties. (For automatic data collection and transmission by third-party SDKs for advertising, billing, and analytics, please refer to Sections 4 and 7.)</p>
+
+        <h3>3. Device Permissions, AI Features, and User-to-User Communication (Applicable Apps Only)</h3>
         <ul>
-            <li><strong>Device Identifiers (Apps with Ads):</strong> Third-party ad services (such as Google AdMob) may automatically collect advertising IDs (e.g., AAID) to deliver personalized ads and measure performance. This data does not identify you personally.</li>
-            <li><strong>Camera and Microphone Permissions (Applicable Apps Only):</strong> In Apps that include camera or microphone features, permissions are used solely for in-app video analysis, special effects, and recording. Apps that do not require these features do not access your camera or microphone. All data is processed locally on your device and is never uploaded to our servers.</li>
+            <li><strong>Camera and Microphone Permissions:</strong> In Apps that include camera or microphone features, these permissions are used solely for in-app video analysis, special effects, and recording. Apps that do not require these features do not access your camera or microphone.</li>
+            <li><strong>AI and Machine Learning Features:</strong> In Apps that include features using machine learning or AI technologies such as MediaPipe, we may analyze and process input data—such as camera images, video, audio, and text—on your device to the extent necessary to provide the feature. For features processed entirely on your device, input data and analysis results are not sent to our servers. If we provide a feature that uses a cloud-based AI service and processes all or part of the input data on an external server, we will provide the necessary information in advance—including the data to be sent, the recipient, and the purpose of use—through in-app explanations or this Policy.</li>
+            <li><strong>User-to-User Communication and Sharing Features:</strong> In Apps that include features allowing users to exchange or share information with other users via the internet or device communication functions (such as Wi-Fi, Bluetooth, near-field communication, or OS sharing features), data may be transmitted based on the user's own actions. We do not permanently store such shared data on our servers. When using sharing features, please avoid sending personal or confidential information unintentionally.</li>
         </ul>
 
-        <h3>2. Sharing, Encryption, and Deletion</h3>
-        <ul>
-            <li><strong>Third-Party Sharing:</strong> We do not share personal data with third parties except as required by law.</li>
-            <li><strong>Data Security:</strong> Data transmitted via ad SDKs is encrypted in transit using secure protocols (HTTPS).</li>
-            <li><strong>Data Deletion:</strong> Our Apps do not require account registration and store no user data on our servers. On-device media files or app data can be managed and deleted by the user at any time.</li>
-        </ul>
+        <h3>4. Third-Party SDKs for Advertising, Analytics, and In-App Purchases (Applicable Apps Only)</h3>
+        <p>To deliver ads (including banner ads, interstitial ads, and rewarded ads that grant temporary feature unlocks), improve app quality, fix bugs, perform statistical analysis, and process in-app purchases, our Apps may use third-party SDKs provided by Google LLC and other providers (such as Google AdMob, Google Play Billing, and Firebase).</p>
+        <p>These third-party SDKs may automatically collect and transmit advertising identifiers (e.g., AAID), device information, app information, usage statistics, operation logs, crash data, and diagnostic information to deliver and measure ads, prevent fraud, analyze errors, and process payments. Data transmitted via SDKs is encrypted in transit using secure protocols such as HTTPS.</p>
+        <p>Because we cannot fully inspect or control the exact methods and data items collected and used internally by third-party SDKs, such processing is governed by each provider's published privacy policy and data disclosures (see the official links in Section 7).</p>
+        <p>You can disable personalized ads through your device settings (Settings &gt; Google &gt; Ads). If a privacy protection setting provided by your device or platform (such as a do-not-track setting) is detected, we respect that setting and restrict data collection as appropriate.</p>
+        <p>In Apps that offer in-app purchases, we offer <strong>only one-time, non-consumable purchases</strong> (such as ad removal or feature unlocks); we do not offer recurring subscriptions, automatic renewals, or randomized/gacha-style purchases. Payment status information is processed through Google Play's billing system (Google Play Billing) to handle purchases, verify purchase history and licenses, restore purchases, and check refund or cancellation status. Verified purchase status is cached locally on your device (such as in local storage) so that ad-free status and unlocked features remain available offline, and is automatically synchronized with Google Play when launching or resuming the App while online. While an ad-free purchase is active, ads are not displayed. We never directly obtain or store your credit card or bank account information.</p>
 
-        <h3>3. Disclaimer</h3>
-        <p>We assume no liability for any damages or disadvantages arising from the use of our Apps. All Apps are provided strictly for entertainment purposes.</p>
+        <h3>5. Users in the European Economic Area (EEA) and the United Kingdom</h3>
+        <p>For users residing in the EEA and the United Kingdom, we manage consent for ad delivery and data processing in accordance with applicable data protection laws (such as the GDPR), including through the use of the Google User Messaging Platform (UMP) SDK or similar tools. You may withdraw or change your consent at any time through the App or your device settings.</p>
 
-        <h3>4. Contact</h3>
-        <p>For inquiries, please contact: bonsai.project.2026@gmail.com</p>
-        
-        <hr style="margin: 30px 0; border: 0; border-top: 1px solid #00ff33;">
+        <h3>6. Changes to External Services and Their Policies</h3>
+        <p>For the AI technologies, SDKs, advertising services, billing services, analytics services, and other external services we use, the handling of information may change when the provider updates its specifications, features, data collection/transmission methods, terms of service, or privacy policy. We review providers' published information and our App implementations, and if a material change occurs, we update this Policy, in-app explanations, and platform data disclosures as necessary, and provide notices or obtain consent as required by applicable laws and platform rules. If we cannot complete the necessary steps before a changed practice takes effect, we may suspend or restrict the relevant feature.</p>
 
-        <h3>■ Supplementary Provisions</h3>
-        <p>The following provisions supplement the sections above and apply only to Apps that include the relevant features.</p>
-
-        <h3>5. Usage Analytics and Payment Management (Applicable Apps Only)</h3>
-        <p>In Apps that display ads, the SDK of our third-party ad service provider, Google LLC (Google AdMob), may automatically collect advertising identifiers (e.g., AAID) and device information. In addition, to improve app quality, fix bugs, and perform statistical analysis of usage, we may collect app operation logs and crash data through data collection modules provided by Google (such as Firebase). This information is not linked to information that directly identifies you, such as your name or contact details, and is used solely to display ads and to measure and improve app performance.</p>
-        <p>You can disable personalized ads through your device settings (Settings &gt; Google &gt; Ads). If a privacy protection setting provided by your device or platform (such as a do-not-track setting) is detected, we will respect that setting and restrict data collection as appropriate. For details, please refer to Google’s Privacy Policy.</p>
-        <p>In Apps that offer in-app purchases (such as one-time, non-consumable purchases for ad removal or feature unlocks), we process payment status information through Google Play's billing system (Google Play Billing) to handle purchases, verify purchase history and licenses, restore purchases, and check refund or cancellation status. Verified purchase status is cached locally on your device (such as in local storage) so that ad-free status and unlocked features remain available offline, and is automatically synchronized with Google Play when launching or resuming the App while online. While an ad-free purchase is active, ads are not displayed. We never directly obtain or store your credit card or bank account information.</p>
-
-        <h3>6. Data Processing in AI-Powered Features (Applicable Apps Only)</h3>
-        <p>In Apps that include features using machine learning or AI technologies such as MediaPipe, we may analyze and process input data, such as camera images, video, audio, and text, on your device to the extent necessary to provide the feature.</p>
-        <p>For features that are processed entirely on your device, the input images, video, audio, and the analysis results are not sent to our servers. However, depending on the specifications of the SDKs or external services used, device information, app information, usage statistics, diagnostic information, and similar data may be sent to the service provider for purposes such as providing the feature, updating models, measuring performance, and analyzing bugs.</p>
-        <p>If we provide a feature that uses a cloud-based AI service or similar and processes all or part of the input data on an external server, we will provide the necessary information in advance, such as the data to be sent, the recipient, and the purpose of use, through in-app explanations or this Policy.</p>
-        <p>The actual scope of data processing varies depending on the features, technologies, and settings of each App.</p>
-
-        <h3>7. Users in the European Economic Area (EEA) and the United Kingdom</h3>
-        <p>For users residing in the EEA and the United Kingdom, we manage consent for ad delivery and data processing in accordance with applicable data protection laws (such as the GDPR), including through the use of the Google User Messaging Platform (UMP) SDK or similar tools. You may withdraw or change your consent at any time through the app or your device settings.</p>
-
-        <h3>8. Changes to External Services and Their Policies</h3>
-        <p>For the AI technologies, SDKs, advertising services, analytics services, and other external services we use, the handling of information may change when the provider changes its specifications, features, methods of collecting, processing, or transmitting data, terms of service, or privacy policy.</p>
-        <p>We review the publicly available information of the external services we use as well as our App implementations. If a material change occurs in how your information is handled, we will update this Policy, in-app explanations, and the data disclosures on each platform as necessary. We will also provide notices, obtain consent, and take other measures as required by applicable laws and platform rules.</p>
-        <p>If a change in an external service requires new explanations or consent from users, we will take the necessary steps before providing the relevant feature. If we cannot complete the necessary steps before the changed handling takes effect, we may suspend or restrict the feature.</p>
-        <p>For how information is handled by external services, please refer to the materials published by each provider:</p>
+        <h3>7. Official Policies and Data Disclosures of External Services</h3>
+        <p>For details on how information is handled by external service providers, please refer to their official materials:</p>
         <ul>
             <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
-            <li>Google AdMob (Google Mobile Ads SDK) data disclosure: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
-            <li>Firebase privacy information: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
+            <li>Google AdMob (Google Mobile Ads SDK) Data Disclosure: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+            <li>Firebase Privacy Information: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
         </ul>
-        <p>These external materials describe how each provider handles information. How information is collected, used, transmitted, and shared in our Apps is governed by this Policy and, where applicable, in-app explanations.</p>
 
-        <h3>9. Changes to This Privacy Policy</h3>
-        <p>We may revise this Policy as necessary due to changes in laws or App specifications. If we make material changes, we will notify users through the app or our website. The revised Policy takes effect when it is posted in the app or on the website, or on the effective date specified.</p>
-        <p>Last updated / Effective date: December 7, 2026</p>
+        <h3>8. Changes to This Privacy Policy</h3>
+        <p>We may revise this Policy as necessary due to changes in laws or App specifications. If we make material changes, we will notify users in advance through the App or our website. The revised Policy takes effect when posted in the App or on our website, or on the effective date specified.</p>
+
+        <h3>9. Operator Information, Contact, and Related Policies</h3>
+        <div class="info-box">
+            <p><strong>Operator / Seller:</strong> Bonsai Project / 盆栽企画</p>
+            <p><strong>Contact Email:</strong> <a href="mailto:bonsai.project.2026@gmail.com">bonsai.project.2026@gmail.com</a></p>
+            <p><strong>Target Applications &amp; Statutory Disclosures:</strong> <a href="https://mizotan.github.io/bonsaiproject/legal.html">Legal Portal</a> (<a href="https://mizotan.github.io/bonsaiproject/legal.html#tokushoho">Act on Specified Commercial Transactions</a>)</p>
+            <p><strong>Terms of Service:</strong> <a href="https://mizotan.github.io/terms/ky_terms.html">Terms of Service (English)</a> / <a href="https://mizotan.github.io/terms/">All Languages</a></p>
+        </div>
+        <p class="meta-date">Established: October 16, 2026 / Last Updated &amp; Effective: December 14, 2026</p>
     </div>
+
 </div>
 </body>
 </html>

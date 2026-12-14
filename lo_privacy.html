@@ -5,155 +5,143 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ (ລາວ/English) - Bonsai Project</title>
     <style>
-        body { font-family: 'Courier New', Courier, monospace, sans-serif; background-color: #000000; color: #00ff33; padding: 20px; margin: 0; line-height: 1.6; } 
-        .container { max-width: 650px; margin: 0 auto; } 
-        .back-link a { color: #00ff33; text-decoration: none; font-weight: bold; } 
-        .policy { font-size: 13px; color: #00cc22; } 
-        .policy h2 { font-size: 18px; border-bottom: 1px solid #00ff33; padding-bottom: 5px; color: #00ff33; text-shadow: 0 0 4px #00ff33; } 
-        .policy h3 { font-size: 14px; margin-top: 20px; color: #00ff33; } 
-        .policy a { color: #00ff33; text-decoration: underline; }
-        hr { border: 0; border-top: 1px dashed #00cc22; margin: 30px 0; }
-        /* 🟢 ベクタースキャン色の発光スクロールバー */
-        ::-webkit-scrollbar {
-          width: 8px;
-          background: #000000;
-        }
-        ::-webkit-scrollbar-track {
-          background: #000000;
-          border-left: 1px solid rgba(0, 255, 0, 0.2);
-        }
-        ::-webkit-scrollbar-thumb {
-          background: #008800;
-          border-radius: 4px;
-          box-shadow: 0 0 6px rgba(0, 255, 0, 0.6);
-          border: 1px solid #00FF00;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-          background: #00FF00;
-          box-shadow: 0 0 10px rgba(0, 255, 0, 0.9);
-        }
+        body { font-family: 'Courier New', Courier, monospace, sans-serif; background-color: #000000; color: #00ff33; padding: 20px; margin: 0; line-height: 1.7; }
+        .container { max-width: 680px; margin: 0 auto; }
+        .back-link { margin-bottom: 16px; display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; }
+        .back-link a { color: #00ff33; text-decoration: none; font-weight: bold; }
+        .back-link a:hover { text-decoration: underline; text-shadow: 0 0 4px #00ff33; }
+        .policy { font-size: 13px; color: #00cc22; }
+        .policy h2 { font-size: 18px; border-bottom: 1px solid #00ff33; padding-bottom: 6px; color: #00ff33; text-shadow: 0 0 4px #00ff33; margin-top: 24px; }
+        .policy h3 { font-size: 14px; margin-top: 22px; color: #00ff33; }
+        .policy a, .policy a:visited, .policy a:hover, .policy a:active { color: #00ff33; text-decoration: underline; }
+        .policy ul { padding-left: 22px; }
+        .policy li { margin-bottom: 8px; }
+        .info-box { background-color: rgba(0, 255, 51, 0.05); border: 1px solid #008800; padding: 12px 16px; border-radius: 4px; margin: 14px 0 20px 0; color: #00ff33; }
+        .info-box p { margin: 4px 0; }
+        .app-list { background-color: rgba(0, 255, 51, 0.05); border: 1px solid #008800; padding: 12px 16px 12px 34px; border-radius: 4px; margin: 10px 0 18px 0; }
+        .app-list li { margin-bottom: 5px; color: #00ff33; }
+        table.legal-table { width: 100%; border-collapse: collapse; margin: 14px 0 24px 0; font-size: 12.5px; }
+        table.legal-table th, table.legal-table td { border: 1px solid #008800; padding: 9px 10px; text-align: left; vertical-align: top; }
+        table.legal-table th { width: 32%; background-color: rgba(0, 255, 51, 0.08); color: #00ff33; font-weight: bold; }
+        table.legal-table td { color: #00cc22; }
+        hr { border: 0; border-top: 1px dashed #00cc22; margin: 32px 0; }
+        .meta-date { margin-top: 18px; color: #00ff33; font-weight: bold; }
+        .language-selection { margin-top: 40px; padding-top: 20px; border-top: 1px dashed #00cc22; }
+        .language-selection h3 { font-size: 14px; color: #00ff33; margin-bottom: 15px; }
+        .lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; font-size: 12px; }
+        .lang-grid a { color: #00ff33; text-decoration: none; padding: 4px 0; display: inline-block; }
+        .lang-grid a:hover { text-decoration: underline; text-shadow: 0 0 4px #00ff33; }
+        ::-webkit-scrollbar { width: 8px; background: #000000; }
+        ::-webkit-scrollbar-track { background: #000000; border-left: 1px solid rgba(0, 255, 0, 0.2); }
+        ::-webkit-scrollbar-thumb { background: #008800; border-radius: 4px; box-shadow: 0 0 6px rgba(0, 255, 0, 0.6); border: 1px solid #00FF00; }
+        ::-webkit-scrollbar-thumb:hover { background: #00FF00; box-shadow: 0 0 10px rgba(0, 255, 0, 0.9); }
     </style>
 </head>
 <body>
 <div class="container">
-    <div class="back-link"><a href="index.html">◀ RETURN TO HOME</a></div>
+    <div class="back-link"><a href="index.html">◀ RETURN TO HOME</a><a href="ja_privacy.html">🇯🇵 日本語（正文 / Authoritative）</a><a href="https://mizotan.github.io/bonsaiproject/legal.html">⚖️ LEGAL PORTAL</a></div>
     <div class="policy">
         <h2>ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ (ລາວ)</h2>
-        <p>Bonsai Project / 盆栽企画 ("ພວກເຮົາ") ກຳນົດນະໂຍບາຍຄວາມເປັນສ່ວນຕົວນີ້ ກ່ຽວກັບການຈັດການຂໍ້ມູນຜູ້ໃຊ້ໃນທຸກແອັບພລິເຄຊັນສະມາດໂຟນ ("ແອັບ") ທີ່ພັດທະນາ ແລະ ສະໜອງໃຫ້ໂດຍພວກເຮົາ. (※ສຳລັບລາຍຊື່ສະເພາະຂອງແອັບທີ່ກ່ຽວຂ້ອງ, ກະລຸນາເບິ່ງທີ່ <a href="index.html">ໜ້າຫຼັກ</a>).</p>
-        
-        <h3>1. ການເກັບກຳຂໍ້ມູນ ແລະ ຈຸດປະສົງ</h3>
+        <p>Bonsai Project / 盆栽企画 (“ພວກເຮົາ” ຫຼື “ຂອງພວກເຮົາ”) ກຳນົດນະໂຍບາຍຄວາມເປັນສ່ວນຕົວນີ້ (“ນະໂຍບາຍ”) ກ່ຽວກັບການຈັດການຂໍ້ມູນຜູ້ໃຊ້ໃນແອັບສະມາດໂຟນຂອງພວກເຮົາທີ່ມີໂຄສະນາ ແລະ ການຊື້ໃນແອັບ (“ແອັບ”). ສຳລັບລາຍຊື່ສະເພາະຂອງແອັບທີ່ຢູ່ພາຍໃຕ້ນະໂຍບາຍນີ້, ກະລຸນາກວດເບິ່ງ <a href="https://mizotan.github.io/bonsaiproject/legal.html">ພອດທໍດ້ານກົດໝາຍ</a> ຂອງພວກເຮົາ.</p>
+
+        <h3>1. ຂອບເຂດ ແລະ ພາສາຫຼັກ</h3>
+        <p>ນະໂຍບາຍນີ້ໃຊ້ກັບຜູ້ໃຊ້ແອັບທຸກຄົນ. <a href="ja_privacy.html">ສະບັບພາສາຍີ່ປຸ່ນຂອງນະໂຍບາຍນີ້</a> ແມ່ນຂໍ້ຄວາມທາງການທີ່ມີຜົນບັງຄັບໃຊ້. ໃນກໍລະນີທີ່ມີຄວາມແຕກຕ່າງ ຫຼື ການຕີຄວາມບໍ່ກົງກັນລະຫວ່າງສະບັບພາສາຍີ່ປຸ່ນ ແລະ ສະບັບແປໃດໜຶ່ງ, ສະບັບພາສາຍີ່ປຸ່ນຈະຖືກຍຶດຖືເປັນຫຼັກໃນທຸກກໍລະນີ.</p>
+
+        <h3>2. ການເກັບກຳຂໍ້ມູນໂດຍພວກເຮົາ ແລະ ການແບ່ງປັນໃຫ້ບຸກຄົນທີສາມ</h3>
+        <p>ພວກເຮົາບໍ່ໄດ້ເກັບກຳ, ຮັບເອົາ ຫຼື ເກັບຮັກສາໄວ້ໂດຍກົງໃນເຊີບເວີຂອງພວກເຮົາເອງເຊິ່ງຂໍ້ມູນໃດໆທີ່ລະບຸຕົວຕົນຂອງທ່ານໂດຍກົງ ເຊັ່ນ: ຊື່, ທີ່ຢູ່ ຫຼື ຂໍ້ມູນຕິດຕໍ່. ແອັບຂອງພວກເຮົາບໍ່ຈຳເປັນຕ້ອງລົງທະບຽນບັນຊີ, ແລະ ທ່ານສາມາດຈັດການ ແລະ ລຶບໄຟລ໌ມີເດຍ ຫຼື ຂໍ້ມູນແອັບທີ່ບັນທຶກໄວ້ໃນອຸປະກອນຂອງທ່ານໄດ້ທຸກເວລາ.</p>
+        <p>ຍົກເວັ້ນກໍລະນີທີ່ກົດໝາຍກຳນົດ, ພວກເຮົາບໍ່ແບ່ງປັນ ຫຼື ສະໜອງຂໍ້ມູນສ່ວນຕົວທີ່ໄດ້ຮັບໂດຍກົງຈາກພວກເຮົາໃຫ້ແກ່ບຸກຄົນທີສາມ. (ສຳລັບການເກັບກຳ ແລະ ສົ່ງຂໍ້ມູນອັດຕະໂນມັດໂດຍ SDK ຂອງບຸກຄົນທີສາມເພື່ອການໂຄສະນາ, ການຊຳລະເງິນ ແລະ ການວິເຄາະ, ກະລຸນາເບິ່ງພາກທີ 4 ແລະ 7.)</p>
+
+        <h3>3. ການອະນຸຍາດອຸປະກອນ, ຄຸນສົມບັດ AI ແລະ ການສື່ສານລະຫວ່າງຜູ້ໃຊ້ (ສະເພາະແອັບທີ່ກ່ຽວຂ້ອງ)</h3>
         <ul>
-            <li><strong>ຕົວລະບຸອຸປະກອນ (ສະເພາະແອັບທີ່ມີໂຄສະນາ):</strong> ໃນແອັບທີ່ສະແດງໂຄສະນາ, SDK ຂອງບໍລິການໂຄສະນາພາກສ່ວນທີສາມ (ເຊັ່ນ Google AdMob) ອາດຈະເກັບກຳຕົວລະບຸການໂຄສະນາ (ເຊັ່ນ AAID) ແລະ ຂໍ້ມູນອຸປະກອນໂດຍອັດຕະໂນມັດ. ຂໍ້ມູນນີ້ຖືກນຳໃຊ້ເພື່ອສະແດງໂຄສະນາທີ່ເໝາະສົມ ແລະ ວັດແທກປະສິດທິພາບເທົ່ານັ້ນ, ແລະ ບໍ່ສາມາດລະບຸຕົວຕົນຂອງທ່ານໄດ້.</li>
-            <li><strong>ສິດອະນຸຍາດກ້ອງຖ່າຍຮູບ ແລະ ໄມໂຄຣໂຟນ (ສະເພາະແອັບທີ່ມີຄຸນສົມບັດທີ່ກ່ຽວຂ້ອງ):</strong> ໃນແອັບທີ່ມີຄຸນສົມບັດກ້ອງຖ່າຍຮູບ ຫຼື ໄມໂຄຣໂຟນ, ສິດອະນຸຍາດເຫຼົ່ານີ້ຖືກນຳໃຊ້ສຳລັບການວິເຄາະວິດີໂອພາຍໃນແອັບ, ເອັບເຟັກພິເສດ, ແລະ ການບັນທຶກສຽງ/ວິດີໂອເທົ່ານັ້ນ. ແອັບທີ່ບໍ່ຕ້ອງການຄຸນສົມບັດເຫຼົ່ານີ້ຈະບໍ່ເຂົ້າເຖິງກ້ອງຖ່າຍຮູບ ຫຼື ໄມໂຄຣໂຟນຂອງທ່ານເດັດຂາດ. ຂໍ້ມູນທີ່ເກັບກຳທັງໝົດຈະຖືກປະມວນຜົນພາຍໃນອຸປະກອນຂອງທ່ານ (local) ເທົ່ານັ້ນ ແລະ ຈະບໍ່ຖືກສົ່ງ, ເກັບກຳ, ຫຼື ບັນທຶກໄວ້ໃນເຊີບເວີຂອງພວກເຮົາ.</li>
+            <li><strong>ການອະນຸຍາດກ້ອງຖ່າຍຮູບ ແລະ ໄມໂຄຣໂຟນ:</strong> ໃນແອັບທີ່ມີຄຸນສົມບັດກ້ອງຖ່າຍຮູບ ຫຼື ໄມໂຄຣໂຟນ, ການອະນຸຍາດເຫຼົ່ານີ້ຖືກໃຊ້ສະເພາະສຳລັບການວິເຄາະວິດີໂອໃນແອັບ, ເອັບເຟັກພິເສດ ແລະ ການບັນທຶກສຽງເທົ່ານັ້ນ. ແອັບທີ່ບໍ່ຕ້ອງການຄຸນສົມບັດເຫຼົ່ານີ້ຈະບໍ່ເຂົ້າເຖິງກ້ອງຖ່າຍຮູບ ຫຼື ໄມໂຄຣໂຟນຂອງທ່ານ.</li>
+            <li><strong>ຄຸນສົມບັດ AI ແລະ Machine Learning:</strong> ໃນແອັບທີ່ໃຊ້ເຕັກໂນໂລຊີ machine learning ຫຼື AI ເຊັ່ນ MediaPipe, ຂໍ້ມູນປ້ອນເຂົ້າ (ຮູບພາບກ້ອງ, ວິດີໂອ, ສຽງ, ຂໍ້ຄວາມ) ອາດຈະຖືກວິເຄາະ ແລະ ປະມວນຜົນໃນອຸປະກອນຂອງທ່ານຕາມຂອບເຂດທີ່ຈຳເປັນເພື່ອໃຫ້ຄຸນສົມບັດເຮັດວຽກ. ສຳລັບຄຸນສົມບັດທີ່ປະມວນຜົນທັງໝົດໃນອຸປະກອນ, ຂໍ້ມູນປ້ອນເຂົ້າ ແລະ ຜົນລັບຈະບໍ່ຖືກສົ່ງໄປຍັງເຊີບເວີຂອງພວກເຮົາ. ຖ້າພວກເຮົາໃຫ້ບໍລິການຄຸນສົມບັດ cloud AI ທີ່ປະມວນຜົນຂໍ້ມູນໃນເຊີບເວີພາຍນອກ, ພວກເຮົາຈະແຈ້ງຂໍ້ມູນລ່ວງໜ້າກ່ຽວກັບຂໍ້ມູນທີ່ສົ່ງ, ຜູ້ຮັບ ແລະ ຈຸດປະສົງໃນແອັບ ຫຼື ໃນນະໂຍບາຍນີ້.</li>
+            <li><strong>ຄຸນສົມບັດການສື່ສານ ແລະ ແບ່ງປັນລະຫວ່າງຜູ້ໃຊ້:</strong> ໃນແອັບທີ່ອະນຸຍາດໃຫ້ຜູ້ໃຊ້ແລກປ່ຽນ ຫຼື ແບ່ງປັນຂໍ້ມູນຜ່ານອິນເຕີເນັດ ຫຼື ຟັງຊັນການສື່ສານຂອງອຸປະກອນ (ເຊັ່ນ Wi-Fi, Bluetooth, ການສື່ສານໄລຍະໃກ້ ຫຼື ການແບ່ງປັນຂອງລະບົບປະຕິບັດການ), ຂໍ້ມູນອາດຈະຖືກສົ່ງຕາມການກະທຳຂອງຜູ້ໃຊ້ເອງ. ພວກເຮົາບໍ່ໄດ້ເກັບຮັກສາຂໍ້ມູນທີ່ແບ່ງປັນດັ່ງກ່າວໄວ້ຖາວອນໃນເຊີບເວີຂອງພວກເຮົາ. ເມື່ອໃຊ້ຄຸນສົມບັດການແບ່ງປັນ, ກະລຸນາລະມັດລະວັງບໍ່ໃຫ້ສົ່ງຂໍ້ມູນສ່ວນຕົວ ຫຼື ຂໍ້ມູນຄວາມລັບໂດຍບໍ່ຕັ້ງໃຈ.</li>
         </ul>
-        
-        <h3>2. ການແບ່ງປັນ, ການເຂົ້າລະຫັດ ແລະ ການລຶບຂໍ້ມູນ</h3>
+
+        <h3>4. SDK ຂອງບຸກຄົນທີສາມສຳລັບການໂຄສະນາ, ການວິເຄາະ ແລະ ການຊື້ໃນແອັບ (ສະເພາະແອັບທີ່ກ່ຽວຂ້ອງ)</h3>
+        <p>ເພື່ອສະແດງໂຄສະນາ (ລວມທັງແບນເນີ, ໂຄສະນາເຕັມຈໍ ແລະ ໂຄສະນາແບບມີລາງວັນທີ່ປົດລັອກຄຸນສົມບັດຊົ່ວຄາວ), ປັບປຸງຄຸນນະພາບແອັບ, ແກ້ໄຂຂໍ້ຜິດພາດ, ວິເຄາະສະຖິຕິ ແລະ ດຳເນີນການຊື້ໃນແອັບ, ແອັບຂອງພວກເຮົາອາດຈະໃຊ້ SDK ຂອງບຸກຄົນທີສາມຈາກ Google LLC ແລະ ຜູ້ໃຫ້ບໍລິການອື່ນໆ (ເຊັ່ນ Google AdMob, Google Play Billing ແລະ Firebase).</p>
+        <p>SDK ຂອງບຸກຄົນທີສາມເຫຼົ່ານີ້ອາດຈະເກັບກຳ ແລະ ສົ່ງຂໍ້ມູນອັດຕະໂນມັດ ເຊັ່ນ: ຕົວລະບຸໂຄສະນາ (ເຊັ່ນ AAID), ຂໍ້ມູນອຸປະກອນ ແລະ ແອັບ, ສະຖິຕິການນຳໃຊ້, ບັນທຶກການເຮັດວຽກ, ຂໍ້ມູນແອັບຄ້າງ ແລະ ຂໍ້ມູນການວິນິດໄສ ເພື່ອການສະແດງ ແລະ ວັດຜົນໂຄສະນາ, ການປ້ອງກັນການສໍ້ໂກງ, ການວິເຄາະຂໍ້ຜິດພາດ ແລະ ການປະມວນຜົນການຊຳລະເງິນ. ຂໍ້ມູນທີ່ສົ່ງຜ່ານ SDK ຈະຖືກເຂົ້າລະຫັດລະຫວ່າງການສົ່ງດ້ວຍໂປຣໂຕຄໍທີ່ປອດໄພ ເຊັ່ນ HTTPS.</p>
+        <p>ເນື່ອງຈາກພວກເຮົາບໍ່ສາມາດກວດສອບ ຫຼື ຄວບຄຸມໄດ້ຢ່າງສົມບູນເຖິງວິທີການ ແລະ ລາຍການຂໍ້ມູນສະເພາະທີ່ SDK ຂອງບຸກຄົນທີສາມເກັບກຳ ແລະ ນຳໃຊ້ພາຍໃນ, ການຈັດການດັ່ງກ່າວຈຶ່ງຢູ່ພາຍໃຕ້ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ ແລະ ການເປີດເຜີຍຂໍ້ມູນທີ່ເຜີຍແຜ່ຂອງຜູ້ໃຫ້ບໍລິການແຕ່ລະລາຍ (ເບິ່ງລິ້ງທາງການໃນພາກທີ 7).</p>
+        <p>ທ່ານສາມາດປິດໂຄສະນາທີ່ປັບແຕ່ງສະເພາະບຸກຄົນໄດ້ໃນການຕັ້ງຄ່າອຸປະກອນຂອງທ່ານ (ການຕັ້ງຄ່າ &gt; Google &gt; ໂຄສະນາ). ຖ້າກວດພົບການຕັ້ງຄ່າຄວາມເປັນສ່ວນຕົວຂອງອຸປະກອນ ຫຼື ແພລັດຟອມ (ເຊັ່ນ ການປະຕິເສດການຕິດຕາມ), ພວກເຮົາຈະເຄົາລົບການຕັ້ງຄ່ານັ້ນ ແລະ ຈຳກັດການເກັບກຳຂໍ້ມູນຕາມຄວາມເໝາະສົມ.</p>
+        <p>ໃນແອັບທີ່ມີການຊື້ໃນແອັບ, ພວກເຮົາສະເໜີສະເພາະ <strong>ການຊື້ຄັ້ງດຽວແບບບໍ່ໝົດອາຍຸ (non-consumable)</strong> (ເຊັ່ນ ການລຶບໂຄສະນາ ຫຼື ການປົດລັອກຄຸນສົມບັດ) ເທົ່ານັ້ນ; ພວກເຮົາບໍ່ສະເໜີການສະໝັກສະມາຊິກແບບຕໍ່ເນື່ອງ, ການຕໍ່ອາຍຸອັດຕະໂນມັດ ຫຼື ກົນໄກການຈ່າຍເງິນແບບສຸ່ມຄື gacha. ສະຖານະການຊຳລະເງິນຖືກປະມວນຜົນຜ່ານ Google Play Billing ເພື່ອເຮັດໃຫ້ການຊື້ສຳເລັດ, ຢືນຢັນປະຫວັດການຊື້ ແລະ ໃບອະນຸຍາດ, ກູ້ຄືນການຊື້ ແລະ ກວດສອບການຄືນເງິນ ຫຼື ການຍົກເລີກ. ສະຖານະການຊື້ທີ່ຢືນຢັນແລ້ວຈະຖືກບັນທຶກແຄຊໄວ້ໃນອຸປະກອນຂອງທ່ານ (ເຊັ່ນ local storage) ເພື່ອໃຫ້ໂໝດບໍ່ມີໂຄສະນາ ແລະ ຄຸນສົມບັດທີ່ປົດລັອກແລ້ວສາມາດໃຊ້ໄດ້ແບບອອບໄລນ໌, ແລະ ຈະຊິງຄ໌ອັດຕະໂນມັດກັບ Google Play ເມື່ອເປີດ ຫຼື ກັບມາໃຊ້ແອັບແບບອອນໄລນ໌. ຕາບໃດທີ່ການຊື້ລຶບໂຄສະນາຍັງມີຜົນ, ຈະບໍ່ມີໂຄສະນາສະແດງຂຶ້ນ. ພວກເຮົາບໍ່ເຄີຍຮັບ ຫຼື ເກັບຮັກສາຂໍ້ມູນບັດເຄຣດິດ ຫຼື ບັນຊີທະນາຄານຂອງທ່ານໂດຍກົງ.</p>
+
+        <h3>5. ຜູ້ໃຊ້ໃນເຂດເສດຖະກິດເອີຣົບ (EEA) ແລະ ສະຫະລາຊະອານາຈັກ</h3>
+        <p>ສຳລັບຜູ້ໃຊ້ທີ່ອາໄສຢູ່ໃນ EEA ແລະ ສະຫະລາຊະອານາຈັກ, ພວກເຮົາຈັດການການຍິນຍອມສຳລັບການສະແດງໂຄສະນາ ແລະ ການປະມວນຜົນຂໍ້ມູນຕາມກົດໝາຍປົກປ້ອງຂໍ້ມູນທີ່ບັງຄັບໃຊ້ (ເຊັ່ນ GDPR), ລວມທັງການໃຊ້ Google User Messaging Platform (UMP) SDK ຫຼື ເຄື່ອງມືທີ່ຄ້າຍຄືກັນ. ທ່ານສາມາດຖອນ ຫຼື ປ່ຽນແປງການຍິນຍອມຂອງທ່ານໄດ້ທຸກເວລາໃນແອັບ ຫຼື ການຕັ້ງຄ່າອຸປະກອນ.</p>
+
+        <h3>6. ການປ່ຽນແປງການບໍລິການພາຍນອກ ແລະ ນະໂຍບາຍຂອງພວກເຂົາ</h3>
+        <p>ສຳລັບເຕັກໂນໂລຊີ AI, SDK, ການໂຄສະນາ, ການຊຳລະເງິນ, ການວິເຄາະ ແລະ ການບໍລິການພາຍນອກອື່ນໆທີ່ພວກເຮົາໃຊ້, ການຈັດການຂໍ້ມູນອາດຈະປ່ຽນແປງເມື່ອຜູ້ໃຫ້ບໍລິການອັບເດດຂໍ້ກຳນົດ, ຄຸນສົມບັດ, ວິທີການເກັບກຳ/ສົ່ງຂໍ້ມູນ, ເງື່ອນໄຂ ຫຼື ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ. ພວກເຮົາກວດສອບຂໍ້ມູນສາທາລະນະຂອງຜູ້ໃຫ້ບໍລິການ ແລະ ການພັດທະນາແອັບຂອງພວກເຮົາ, ແລະ ຖ້າມີການປ່ຽນແປງທີ່ສຳຄັນ, ພວກເຮົາຈະອັບເດດນະໂຍບາຍນີ້, ຄຳອະທິບາຍໃນແອັບ ແລະ ການເປີດເຜີຍໃນແພລັດຟອມ, ພ້ອມທັງແຈ້ງເຕືອນ ຫຼື ຂໍການຍິນຍອມຕາມຄວາມຈຳເປັນ. ຖ້າບໍ່ສາມາດດຳເນີນຂັ້ນຕອນທີ່ຈຳເປັນໃຫ້ສຳເລັດກ່ອນວັນທີ່ມີຜົນບັງຄັບໃຊ້, ພວກເຮົາອາດຈະໂຈະ ຫຼື ຈຳກັດຄຸນສົມບັດທີ່ກ່ຽວຂ້ອງ.</p>
+
+        <h3>7. ນະໂຍບາຍທາງການ ແລະ ການເປີດເຜີຍຂໍ້ມູນຂອງການບໍລິການພາຍນອກ</h3>
+        <p>ສຳລັບລາຍລະອຽດກ່ຽວກັບວິທີທີ່ຜູ້ໃຫ້ບໍລິການພາຍນອກຈັດການຂໍ້ມູນ, ກະລຸນາອ້າງອີງເອກະສານທາງການຂອງພວກເຂົາ:</p>
         <ul>
-            <li><strong>ການແບ່ງປັນໃຫ້ພາກສ່ວນທີສາມ:</strong> ຍົກເວັ້ນກໍລະນີທີ່ກົດໝາຍກຳນົດ, ພວກເຮົາຈະບໍ່ແບ່ງປັນຂໍ້ມູນສ່ວນຕົວທີ່ເກັບກຳໃຫ້ກັບພາກສ່ວນທີສາມ.</li>
-            <li><strong>ຄວາມປອດໄພຂອງຂໍ້ມູນ:</strong> ຂໍ້ມູນທີ່ສົ່ງຜ່ານ SDK ໂຄສະນາຈະຖືກເຂົ້າລະຫັດດ້ວຍໂປຣໂຕຄອນທີ່ປອດໄພ (ເຊັ່ນ HTTPS) ໃນລະຫວ່າງການສົ່ງ, ຕາມຂໍ້ກຳນົດຂອງຜູ້ໃຫ້ບໍລິການແຕ່ລະລາຍ.</li>
-            <li><strong>ການລຶບຂໍ້ມູນ:</strong> ແອັບຂອງພວກເຮົາບໍ່ຈຳເປັນຕ້ອງລົງທະບຽນບັນຊີ ແລະ ບໍ່ເກັບຮັກສາຂໍ້ມູນຜູ້ໃຊ້ໃດໆໃນເຊີບເວີຂອງພວກເຮົາ. ໄຟລ໌ມີເດຍ ຫຼື ຂໍ້ມູນແອັບທີ່ບັນທຶກໄວ້ໃນອຸປະກອນ ສາມາດຖືກຈັດການ ແລະ ລຶບໂດຍຜູ້ໃຊ້ເອງໄດ້ທຸກເວລາ.</li>
+            <li>ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວຂອງ Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+            <li>ການເປີດເຜີຍຂໍ້ມູນ Google AdMob (Google Mobile Ads SDK): <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+            <li>ຂໍ້ມູນຄວາມເປັນສ່ວນຕົວຂອງ Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
         </ul>
-        
-        <h3>3. ການປະຕິເສດຄວາມຮັບຜິດຊອບ</h3>
-        <p>ພວກເຮົາບໍ່ຮັບຜິດຊອບຕໍ່ຄວາມເສຍຫາຍ ຫຼື ຜົນກະທົບທາງລົບໃດໆ ທີ່ເກີດຈາກການນຳໃຊ້ແອັບຂອງພວກເຮົາ. ທຸກແອັບຖືກສະໜອງໃຫ້ສຳລັບຈຸດປະສົງດ້ານຄວາມບັນເທີງເທົ່ານັ້ນ.</p>
-        
-        <h3>4. ຕິດຕໍ່</h3>
-        <p>ສຳລັບຄຳຖາມ ຫຼື ຂໍ້ສົງໄສໃດໆ, ກະລຸນາຕິດຕໍ່ພວກເຮົາທີ່: bonsai.project.2026@gmail.com</p>
 
-        <hr style="margin: 30px 0; border: 0; border-top: 1px solid #00ff33;">
+        <h3>8. ການປ່ຽນແປງນະໂຍບາຍຄວາມເປັນສ່ວນຕົວນີ້</h3>
+        <p>ພວກເຮົາອາດຈະປັບປຸງນະໂຍບາຍນີ້ຕາມຄວາມຈຳເປັນເນື່ອງຈາກການປ່ຽນແປງຂອງກົດໝາຍ ຫຼື ຂໍ້ກຳນົດຂອງແອັບ. ສຳລັບການປ່ຽນແປງທີ່ສຳຄັນ, ພວກເຮົາຈະແຈ້ງໃຫ້ຜູ້ໃຊ້ຊາບລ່ວງໜ້າຜ່ານແອັບ ຫຼື ເວັບໄຊຂອງພວກເຮົາ. ນະໂຍບາຍທີ່ປັບປຸງໃໝ່ຈະມີຜົນບັງຄັບໃຊ້ເມື່ອເຜີຍແຜ່ ຫຼື ໃນວັນທີມີຜົນບັງຄັບໃຊ້ທີ່ກຳນົດໄວ້.</p>
 
-        <h3>■ ຂໍ້ກຳນົດເພີ່ມເຕີມ</h3>
-        <p>ຂໍ້ກຳນົດຕໍ່ໄປນີ້ແມ່ນເປັນການເພີ່ມເຕີມຈາກພາກສ່ວນຂ້າງເທິງ ແລະ ນຳໃຊ້ສະເພາະກັບແອັບທີ່ມີຄຸນສົມບັດທີ່ກ່ຽວຂ້ອງເທົ່ານັ້ນ.</p>
-
-        <h3>5. ຂໍ້ເພີ່ມເຕີມກ່ຽວກັບສະຖິຕິການນຳໃຊ້ ແລະ ການຈັດການການຊຳລະເງິນ (ສະເພາະແອັບທີ່ກ່ຽວຂ້ອງ)</h3>
-        <p>ໃນແອັບທີ່ສະແດງໂຄສະນາ, SDK ຂອງຜູ້ໃຫ້ບໍລິການໂຄສະນາພາກສ່ວນທີສາມ, Google LLC (Google AdMob), ອາດຈະເກັບກຳຕົວລະບຸໂຄສະນາ (ເຊັ່ນ AAID) ແລະ ຂໍ້ມູນອຸປະກອນໂດຍອັດຕະໂນມັດ. ນອກຈາກນີ້, ເພື່ອປັບປຸງຄຸນນະພາບຂອງແອັບ, ແກ້ໄຂຂໍ້ຜິດພາດ, ແລະ ວິເຄາະສະຖິຕິການນຳໃຊ້, ພວກເຮົາອາດຈະເກັບກຳບັນທຶກການເຮັດວຽກຂອງແອັບ ແລະ ຂໍ້ມູນການຂັດຂ້ອງຜ່ານໂມດູນການເກັບກຳຂໍ້ມູນທີ່ສະໜອງໃຫ້ໂດຍ Google (ເຊັ່ນ Firebase). ຂໍ້ມູນເຫຼົ່ານີ້ຈະບໍ່ຕິດພັນກັບຂໍ້ມູນທີ່ສາມາດລະບຸຕົວຕົນຂອງທ່ານໄດ້ໂດຍກົງ (ເຊັ່ນ ຊື່ ຫຼື ຂໍ້ມູນຕິດຕໍ່), ແລະ ຖືກນຳໃຊ້ເພື່ອຈຸດປະສົງໃນການສະແດງໂຄສະນາ ແລະ ວັດແທກ-ປັບປຸງປະສິດທິພາບຂອງແອັບເທົ່ານັ້ນ.</p>
-        <p>ຜູ້ໃຊ້ສາມາດປິດການໂຄສະນາທີ່ປັບແຕ່ງສະເພາະບຸກຄົນໄດ້ຜ່ານການຕັ້ງຄ່າອຸປະກອນ (Settings &gt; Google &gt; Ads). ຖ້າກວດພົບການຕັ້ງຄ່າປົກປ້ອງຄວາມເປັນສ່ວນຕົວທີ່ອຸປະກອນ ຫຼື ແພລດຟອມສະໜອງໃຫ້ (ເຊັ່ນ: ການຕັ້ງຄ່າຫ້າມຕິດຕາມ), ພວກເຮົາຈະເຄົາລົບການຕັ້ງຄ່ານັ້ນ ແລະ ຈຳກັດການເກັບກຳຂໍ້ມູນຕາມຄວາມເໝາະສົມ. ສຳລັບລາຍລະອຽດ, ກະລຸນາເບິ່ງນະໂຍບາຍຄວາມເປັນສ່ວນຕົວຂອງ Google.</p>
-        <p>ໃນແອັບທີ່ມີການຊື້ພາຍໃນແອັບ (ເຊັ່ນ: ການຊື້ຄັ້ງດຽວແບບບໍ່ໝົດໄປເພື່ອລຶບໂຄສະນາ ຫຼື ປົດລັອກຟີເຈີ), ພວກເຮົາປະມວນຜົນຂໍ້ມູນສະຖານະການຊຳລະເງິນຜ່ານລະບົບການຊຳລະເງິນຂອງ Google Play (Google Play Billing) ເພື່ອດຳເນີນການຊື້, ກວດສອບປະຫວັດການຊື້ ແລະ ໃບອະນຸຍາດ, ກູ້ຄືນການຊື້, ແລະ ກວດສອບສະຖານະການຄືນເງິນ ຫຼື ການຍົກເລີກ. ສະຖານະການຊື້ທີ່ຢືນຢັນແລ້ວຈະຖືກບັນທຶກແຄຊໄວ້ໃນອຸປະກອນຂອງທ່ານ (ເຊັ່ນ: ໃນບ່ອນເກັບຂໍ້ມູນທ້ອງຖິ່ນ) ເພື່ອໃຫ້ສະຖານະບໍ່ມີໂຄສະນາ ແລະ ຟີເຈີທີ່ປົດລັອກຍັງໃຊ້ງານໄດ້ແບບອອບໄລນ໌, ແລະ ຈະຊິງຄ໌ກັບ Google Play ໂດຍອັດຕະໂນມັດເມື່ອເປີດ ຫຼື ກັບມາໃຊ້ແອັບໃນຂະນະທີ່ອອນໄລນ໌. ໃນຂະນະທີ່ການຊື້ແບບບໍ່ມີໂຄສະນາມີຜົນບັງຄັບໃຊ້, ໂຄສະນາຈະບໍ່ຖືກສະແດງ. ພວກເຮົາບໍ່ເຄີຍເກັບກຳ ຫຼື ເກັບຮັກສາຂໍ້ມູນບັດເຄຣດິດ ຫຼື ບັນຊີທະນາຄານຂອງທ່ານໂດຍກົງ.</p>
-
-        <h3>6. ການປະມວນຜົນຂໍ້ມູນໃນຄຸນສົມບັດທີ່ໃຊ້ເທັກໂນໂລຢີ AI (ສະເພາະແອັບທີ່ກ່ຽວຂ້ອງ)</h3>
-        <p>ໃນແອັບທີ່ມີຄຸນສົມບັດການຮຽນຮູ້ຂອງເຄື່ອງຈັກ ຫຼື ເທັກໂນໂລຢີ AI ເຊັ່ນ MediaPipe, ພວກເຮົາອາດຈະວິເຄາະ ແລະ ປະມວນຜົນຂໍ້ມູນທີ່ປ້ອນເຂົ້າ ເຊັ່ນ: ຮູບພາບຈາກກ້ອງ, ວິດີໂອ, ສຽງ ແລະ ຂໍ້ຄວາມພາຍໃນອຸປະກອນຂອງທ່ານ ໃນຂອບເຂດທີ່ຈຳເປັນສຳລັບການໃຫ້ບໍລິການຄຸນສົມບັດນັ້ນ.</p>
-        <p>ສຳລັບຄຸນສົມບັດທີ່ປະມວນຜົນສຳເລັດພາຍໃນອຸປະກອນຂອງທ່ານ, ຮູບພາບ, ວິດີໂອ, ສຽງ ແລະ ຜົນການວິເຄາະຈະບໍ່ຖືກສົ່ງໄປຍັງເຊີບເວີຂອງພວກເຮົາ. ຢ່າງໃດກໍຕາມ, ອີງຕາມຂໍ້ກຳນົດຂອງ SDK ຫຼື ບໍລິການພາຍນອກທີ່ນຳໃຊ້, ຂໍ້ມູນອຸປະກອນ, ຂໍ້ມູນແອັບ, ສະຖິຕິການນຳໃຊ້, ຂໍ້ມູນການວິນິດໄສ ແລະ ອື່ນໆ ອາດຈະຖືກສົ່ງໄປຫາຜູ້ໃຫ້ບໍລິການ ເພື່ອຈຸດປະສົງເຊັ່ນ: ການສະໜອງຄຸນສົມບັດ, ການອັບເດດໂມເດວ, ການວັດແທກປະສິດທິພາບ ແລະ ການວິເຄາະຂໍ້ຜິດພາດ.</p>
-        <p>ຖ້າພວກເຮົາໃຫ້ບໍລິການຄຸນສົມບັດທີ່ໃຊ້ບໍລິການ AI ບົນຄລາວ (cloud-based) ຫຼື ຄ້າຍຄືກັນ ທີ່ປະມວນຜົນຂໍ້ມູນທີ່ປ້ອນເຂົ້າທັງໝົດ ຫຼື ບາງສ່ວນໃນເຊີບເວີພາຍນອກ, ພວກເຮົາຈະແຈ້ງຂໍ້ມູນທີ່ຈຳເປັນລ່ວງໜ້າ ເຊັ່ນ: ຂໍ້ມູນທີ່ຈະສົ່ງ, ປາຍທາງ ແລະ ຈຸດປະສົງການນຳໃຊ້, ຜ່ານຄຳອະທິບາຍພາຍໃນແອັບ ຫຼື ນະໂຍບາຍນີ້.</p>
-        <p>ຂອບເຂດຕົວຈິງຂອງການປະມວນຜົນຂໍ້ມູນແມ່ນຂຶ້ນກັບຄຸນສົມບັດ, ເທັກໂນໂລຢີ ແລະ ການຕັ້ງຄ່າທີ່ໃຊ້ໃນແຕ່ລະແອັບ.</p>
-
-        <h3>7. ສຳລັບຜູ້ທີ່ອາໄສຢູ່ໃນເຂດເສດຖະກິດເອີຣົບ (EEA) ແລະ ສະຫະລາຊະອານາຈັກ (UK)</h3>
-        <p>ສຳລັບຜູ້ໃຊ້ທີ່ອາໄສຢູ່ໃນ EEA ແລະ UK, ພວກເຮົາຄຸ້ມຄອງການຍິນຍອມສຳລັບການໂຄສະນາ ແລະ ການປະມວນຜົນຂໍ້ມູນຕາມກົດໝາຍປົກປ້ອງຂໍ້ມູນທີ່ບັງຄັບໃຊ້ (ເຊັ່ນ GDPR), ລວມທັງການນຳໃຊ້ SDK ຂອງ Google User Messaging Platform (UMP) ຫຼື ເຄື່ອງມືທີ່ຄ້າຍຄືກັນ. ຜູ້ໃຊ້ສາມາດຖອນ ຫຼື ປ່ຽນແປງການຍິນຍອມໄດ້ທຸກເວລາຜ່ານແອັບ ຫຼື ການຕັ້ງຄ່າອຸປະກອນຂອງທ່ານ.</p>
-
-        <h3>8. ການຮັບມືກັບການປ່ຽນແປງນະໂຍບາຍ ແລະ ບໍລິການພາຍນອກ</h3>
-        <p>ສຳລັບເທັກໂນໂລຢີ AI, SDK, ບໍລິການໂຄສະນາ, ບໍລິການວິເຄາະ ແລະ ບໍລິການພາຍນອກອື່ນໆທີ່ພວກເຮົານຳໃຊ້, ການຈັດການຂໍ້ມູນອາດຈະມີການປ່ຽນແປງເມື່ອຜູ້ໃຫ້ບໍລິການປ່ຽນແປງສະເປັກ, ຄຸນສົມບັດ, ວິທີການເກັບກຳ, ປະມວນຜົນ ຫຼື ສົ່ງຂໍ້ມູນ, ເງື່ອນໄຂການໃຫ້ບໍລິການ ຫຼື ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ.</p>
-        <p>ພວກເຮົາຈະກວດສອບຂໍ້ມູນສາທາລະນະຂອງບໍລິການພາຍນອກທີ່ພວກເຮົານຳໃຊ້ ພ້ອມທັງການຈັດຕັ້ງປະຕິບັດພາຍໃນແອັບຂອງພວກເຮົາ. ຖ້າມີການປ່ຽນແປງທີ່ສຳຄັນໃນວິທີການຈັດການຂໍ້ມູນຂອງທ່ານ, ພວກເຮົາຈະອັບເດດນະໂຍບາຍນີ້, ຄຳອະທິບາຍພາຍໃນແອັບ ແລະ ຂໍ້ມູນການເປີດເຜີຍຂໍ້ມູນໃນແຕ່ລະແພລດຟອມຕາມຄວາມຈຳເປັນ. ພ້ອມກັນນີ້ ພວກເຮົາຈະແຈ້ງໃຫ້ຊາບ, ຂໍຄວາມຍິນຍອມ ແລະ ປະຕິບັດມາດຕະການອື່ນໆ ຕາມທີ່ກົດໝາຍ ແລະ ກົດລະບຽບຂອງແພລດຟອມກຳນົດ.</p>
-        <p>ຖ້າການປ່ຽນແປງໃນບໍລິການພາຍນອກຈຳເປັນຕ້ອງມີຄຳອະທິບາຍໃໝ່ ຫຼື ຂໍຄວາມຍິນຍອມຈາກຜູ້ໃຊ້, ພວກເຮົາຈະດຳເນີນຂັ້ນຕອນທີ່ຈຳເປັນກ່ອນທີ່ຈະສະໜອງຄຸນສົມບັດດັ່ງກ່າວ. ຖ້າພວກເຮົາບໍ່ສາມາດສຳເລັດຂັ້ນຕອນທີ່ຈຳເປັນກ່ອນທີ່ການປ່ຽນແປງຈະມີຜົນບັງຄັບໃຊ້, ພວກເຮົາອາດຈະໂຈະ ຫຼື ຈຳກັດການສະໜອງຄຸນສົມບັດນັ້ນ.</p>
-        <p>ສຳລັບວິທີການຈັດການຂໍ້ມູນໂດຍບໍລິການພາຍນອກ, ກະລຸນາເບິ່ງເອກະສານທີ່ເຜີຍແຜ່ໂດຍຜູ້ໃຫ້ບໍລິການແຕ່ລະລາຍ:</p>
-        <ul>
-            <li>Google ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
-            <li>ຂໍ້ມູນການເປີດເຜີຍຂໍ້ມູນ Google AdMob (Google Mobile Ads SDK): <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
-            <li>ຂໍ້ມູນຄວາມເປັນສ່ວນຕົວ Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
-        </ul>
-        <p>ເອກະສານພາຍນອກເຫຼົ່ານີ້ອະທິບາຍວິທີທີ່ຜູ້ໃຫ້ບໍລິການແຕ່ລະລາຍຈັດການຂໍ້ມູນ. ສຳລັບວິທີການເກັບກຳ, ນຳໃຊ້, ສົ່ງ ແລະ ແບ່ງປັນຂໍ້ມູນພາຍໃນແອັບຂອງພວກເຮົາ ແມ່ນຢູ່ພາຍໃຕ້ນະໂຍບາຍນີ້ ແລະ ຄຳອະທິບາຍພາຍໃນແອັບ (ຖ້າມີ).</p>
-
-        <h3>9. ການປ່ຽນແປງນະໂຍບາຍຄວາມເປັນສ່ວນຕົວນີ້</h3>
-        <p>ນະໂຍບາຍນີ້ອາດຈະຖືກປັບປຸງຕາມຄວາມຈຳເປັນ ເນື່ອງຈາກການປ່ຽນແປງໃນກົດໝາຍ ຫຼື ສະເປັກຂອງແອັບ. ຖ້າພວກເຮົາເຮັດການປ່ຽນແປງທີ່ສຳຄັນ, ພວກເຮົາຈະແຈ້ງໃຫ້ຜູ້ໃຊ້ຊາບຜ່ານແອັບ ຫຼື ເວັບໄຊທ໌ຂອງພວກເຮົາ. ນະໂຍບາຍທີ່ຖືກປັບປຸງຈະມີຜົນບັງຄັບໃຊ້ເມື່ອຖືກປະກາດໃນແອັບ ຫຼື ເວັບໄຊທ໌, ຫຼື ໃນວັນທີມີຜົນບັງຄັບໃຊ້ທີ່ກຳນົດໄວ້.</p>
-        <p>ອັບເດດຫຼ້າສຸດ / ວັນທີມີຜົນບັງຄັບໃຊ້: 7 ທັນວາ 2026</p>
-        
+        <h3>9. ຂໍ້ມູນຜູ້ດຳເນີນການ, ການຕິດຕໍ່ ແລະ ນະໂຍບາຍທີ່ກ່ຽວຂ້ອງ</h3>
+        <div class="info-box">
+            <p><strong>ຜູ້ດຳເນີນການ / ຜູ້ຂາຍ:</strong> Bonsai Project / 盆栽企画</p>
+            <p><strong>ອີເມວຕິດຕໍ່:</strong> <a href="mailto:bonsai.project.2026@gmail.com">bonsai.project.2026@gmail.com</a></p>
+            <p><strong>ແອັບທີ່ຄອບຄຸມ ແລະ ການເປີດເຜີຍຕາມກົດໝາຍ:</strong> <a href="https://mizotan.github.io/bonsaiproject/legal.html">ພອດທໍດ້ານກົດໝາຍ</a> (<a href="https://mizotan.github.io/bonsaiproject/legal.html#tokushoho">ກົດໝາຍວ່າດ້ວຍທຸລະກຳການຄ້າສະເພາະຂອງຍີ່ປຸ່ນ</a>)</p>
+            <p><strong>ເງື່ອນໄຂການໃຫ້ບໍລິການ:</strong> <a href="https://mizotan.github.io/terms/lo_terms.html">ເງື່ອນໄຂການໃຫ້ບໍລິການ (ລາວ)</a> / <a href="https://mizotan.github.io/terms/">ທຸກພາສາ</a></p>
+        </div>
+        <p class="meta-date">ສ້າງຕັ້ງ: 16 ຕຸລາ 2026 / ອັບເດດຫຼ້າສຸດ ແລະ ມີຜົນບັງຄັບໃຊ້: 14 ທັນວາ 2026</p>
         <hr>
-
         <h2>PRIVACY POLICY (English)</h2>
-        <p>Bonsai Project / 盆栽企画 ("we") sets forth this Privacy Policy regarding the handling of user information across all applications ("Apps") developed and provided by us. (For the specific list of target applications, please refer to the <a href="index.html">main page</a>).</p>
+        <p>Bonsai Project / 盆栽企画 ("we," "us," or "our") sets forth this Privacy Policy ("Policy") regarding the handling of user information across our ad-supported and in-app-purchase-enabled smartphone applications ("Apps"). For the specific list of Apps covered by this Policy, please refer to our <a href="https://mizotan.github.io/bonsaiproject/legal.html">Legal Portal</a>.</p>
 
-        <h3>1. Information Collection and Purpose</h3>
+        <h3>1. Applicability and Governing Language</h3>
+        <p>This Policy applies to all users of the Apps. The <a href="ja_privacy.html">Japanese version of this Policy</a> is the authoritative version. If there is any inconsistency or difference in interpretation between the Japanese version and any translated version, the Japanese version shall prevail in all respects.</p>
+
+        <h3>2. Information Collection by Us and Third-Party Sharing</h3>
+        <p>We do not directly collect, obtain, or store on our own servers any information that directly identifies you, such as your name, address, or contact details. Our Apps do not require account registration, and media files or app data stored locally on your device can be managed and deleted by you at any time.</p>
+        <p>Except as required by law, we do not share or provide any personal information directly obtained by us to third parties. (For automatic data collection and transmission by third-party SDKs for advertising, billing, and analytics, please refer to Sections 4 and 7.)</p>
+
+        <h3>3. Device Permissions, AI Features, and User-to-User Communication (Applicable Apps Only)</h3>
         <ul>
-            <li><strong>Device Identifiers (Apps with Ads):</strong> Third-party ad services (such as Google AdMob) may automatically collect advertising IDs (e.g., AAID) to deliver personalized ads and measure performance. This data does not identify you personally.</li>
-            <li><strong>Camera and Microphone Permissions (Applicable Apps Only):</strong> In Apps that include camera or microphone features, permissions are used solely for in-app video analysis, special effects, and recording. Apps that do not require these features do not access your camera or microphone. All data is processed locally on your device and is never uploaded to our servers.</li>
+            <li><strong>Camera and Microphone Permissions:</strong> In Apps that include camera or microphone features, these permissions are used solely for in-app video analysis, special effects, and recording. Apps that do not require these features do not access your camera or microphone.</li>
+            <li><strong>AI and Machine Learning Features:</strong> In Apps that include features using machine learning or AI technologies such as MediaPipe, we may analyze and process input data—such as camera images, video, audio, and text—on your device to the extent necessary to provide the feature. For features processed entirely on your device, input data and analysis results are not sent to our servers. If we provide a feature that uses a cloud-based AI service and processes all or part of the input data on an external server, we will provide the necessary information in advance—including the data to be sent, the recipient, and the purpose of use—through in-app explanations or this Policy.</li>
+            <li><strong>User-to-User Communication and Sharing Features:</strong> In Apps that include features allowing users to exchange or share information with other users via the internet or device communication functions (such as Wi-Fi, Bluetooth, near-field communication, or OS sharing features), data may be transmitted based on the user's own actions. We do not permanently store such shared data on our servers. When using sharing features, please avoid sending personal or confidential information unintentionally.</li>
         </ul>
 
-        <h3>2. Sharing, Encryption, and Deletion</h3>
-        <ul>
-            <li><strong>Third-Party Sharing:</strong> We do not share personal data with third parties except as required by law.</li>
-            <li><strong>Data Security:</strong> Data transmitted via ad SDKs is encrypted in transit using secure protocols (HTTPS).</li>
-            <li><strong>Data Deletion:</strong> Our Apps do not require account registration and store no user data on our servers. On-device media files or app data can be managed and deleted by the user at any time.</li>
-        </ul>
+        <h3>4. Third-Party SDKs for Advertising, Analytics, and In-App Purchases (Applicable Apps Only)</h3>
+        <p>To deliver ads (including banner ads, interstitial ads, and rewarded ads that grant temporary feature unlocks), improve app quality, fix bugs, perform statistical analysis, and process in-app purchases, our Apps may use third-party SDKs provided by Google LLC and other providers (such as Google AdMob, Google Play Billing, and Firebase).</p>
+        <p>These third-party SDKs may automatically collect and transmit advertising identifiers (e.g., AAID), device information, app information, usage statistics, operation logs, crash data, and diagnostic information to deliver and measure ads, prevent fraud, analyze errors, and process payments. Data transmitted via SDKs is encrypted in transit using secure protocols such as HTTPS.</p>
+        <p>Because we cannot fully inspect or control the exact methods and data items collected and used internally by third-party SDKs, such processing is governed by each provider's published privacy policy and data disclosures (see the official links in Section 7).</p>
+        <p>You can disable personalized ads through your device settings (Settings &gt; Google &gt; Ads). If a privacy protection setting provided by your device or platform (such as a do-not-track setting) is detected, we respect that setting and restrict data collection as appropriate.</p>
+        <p>In Apps that offer in-app purchases, we offer <strong>only one-time, non-consumable purchases</strong> (such as ad removal or feature unlocks); we do not offer recurring subscriptions, automatic renewals, or randomized/gacha-style purchases. Payment status information is processed through Google Play's billing system (Google Play Billing) to handle purchases, verify purchase history and licenses, restore purchases, and check refund or cancellation status. Verified purchase status is cached locally on your device (such as in local storage) so that ad-free status and unlocked features remain available offline, and is automatically synchronized with Google Play when launching or resuming the App while online. While an ad-free purchase is active, ads are not displayed. We never directly obtain or store your credit card or bank account information.</p>
 
-        <h3>3. Disclaimer</h3>
-        <p>We assume no liability for any damages or disadvantages arising from the use of our Apps. All Apps are provided strictly for entertainment purposes.</p>
+        <h3>5. Users in the European Economic Area (EEA) and the United Kingdom</h3>
+        <p>For users residing in the EEA and the United Kingdom, we manage consent for ad delivery and data processing in accordance with applicable data protection laws (such as the GDPR), including through the use of the Google User Messaging Platform (UMP) SDK or similar tools. You may withdraw or change your consent at any time through the App or your device settings.</p>
 
-        <h3>4. Contact</h3>
-        <p>For inquiries, please contact: bonsai.project.2026@gmail.com</p>
-        
-        <hr style="margin: 30px 0; border: 0; border-top: 1px solid #00ff33;">
+        <h3>6. Changes to External Services and Their Policies</h3>
+        <p>For the AI technologies, SDKs, advertising services, billing services, analytics services, and other external services we use, the handling of information may change when the provider updates its specifications, features, data collection/transmission methods, terms of service, or privacy policy. We review providers' published information and our App implementations, and if a material change occurs, we update this Policy, in-app explanations, and platform data disclosures as necessary, and provide notices or obtain consent as required by applicable laws and platform rules. If we cannot complete the necessary steps before a changed practice takes effect, we may suspend or restrict the relevant feature.</p>
 
-        <h3>■ Supplementary Provisions</h3>
-        <p>The following provisions supplement the sections above and apply only to Apps that include the relevant features.</p>
-
-        <h3>5. Usage Analytics and Payment Management (Applicable Apps Only)</h3>
-        <p>In Apps that display ads, the SDK of our third-party ad service provider, Google LLC (Google AdMob), may automatically collect advertising identifiers (e.g., AAID) and device information. In addition, to improve app quality, fix bugs, and perform statistical analysis of usage, we may collect app operation logs and crash data through data collection modules provided by Google (such as Firebase). This information is not linked to information that directly identifies you, such as your name or contact details, and is used solely to display ads and to measure and improve app performance.</p>
-        <p>You can disable personalized ads through your device settings (Settings &gt; Google &gt; Ads). If a privacy protection setting provided by your device or platform (such as a do-not-track setting) is detected, we will respect that setting and restrict data collection as appropriate. For details, please refer to Google’s Privacy Policy.</p>
-        <p>In Apps that offer in-app purchases (such as one-time, non-consumable purchases for ad removal or feature unlocks), we process payment status information through Google Play's billing system (Google Play Billing) to handle purchases, verify purchase history and licenses, restore purchases, and check refund or cancellation status. Verified purchase status is cached locally on your device (such as in local storage) so that ad-free status and unlocked features remain available offline, and is automatically synchronized with Google Play when launching or resuming the App while online. While an ad-free purchase is active, ads are not displayed. We never directly obtain or store your credit card or bank account information.</p>
-
-        <h3>6. Data Processing in AI-Powered Features (Applicable Apps Only)</h3>
-        <p>In Apps that include features using machine learning or AI technologies such as MediaPipe, we may analyze and process input data, such as camera images, video, audio, and text, on your device to the extent necessary to provide the feature.</p>
-        <p>For features that are processed entirely on your device, the input images, video, audio, and the analysis results are not sent to our servers. However, depending on the specifications of the SDKs or external services used, device information, app information, usage statistics, diagnostic information, and similar data may be sent to the service provider for purposes such as providing the feature, updating models, measuring performance, and analyzing bugs.</p>
-        <p>If we provide a feature that uses a cloud-based AI service or similar and processes all or part of the input data on an external server, we will provide the necessary information in advance, such as the data to be sent, the recipient, and the purpose of use, through in-app explanations or this Policy.</p>
-        <p>The actual scope of data processing varies depending on the features, technologies, and settings of each App.</p>
-
-        <h3>7. Users in the European Economic Area (EEA) and the United Kingdom</h3>
-        <p>For users residing in the EEA and the United Kingdom, we manage consent for ad delivery and data processing in accordance with applicable data protection laws (such as the GDPR), including through the use of the Google User Messaging Platform (UMP) SDK or similar tools. You may withdraw or change your consent at any time through the app or your device settings.</p>
-
-        <h3>8. Changes to External Services and Their Policies</h3>
-        <p>For the AI technologies, SDKs, advertising services, analytics services, and other external services we use, the handling of information may change when the provider changes its specifications, features, methods of collecting, processing, or transmitting data, terms of service, or privacy policy.</p>
-        <p>We review the publicly available information of the external services we use as well as our App implementations. If a material change occurs in how your information is handled, we will update this Policy, in-app explanations, and the data disclosures on each platform as necessary. We will also provide notices, obtain consent, and take other measures as required by applicable laws and platform rules.</p>
-        <p>If a change in an external service requires new explanations or consent from users, we will take the necessary steps before providing the relevant feature. If we cannot complete the necessary steps before the changed handling takes effect, we may suspend or restrict the feature.</p>
-        <p>For how information is handled by external services, please refer to the materials published by each provider:</p>
+        <h3>7. Official Policies and Data Disclosures of External Services</h3>
+        <p>For details on how information is handled by external service providers, please refer to their official materials:</p>
         <ul>
             <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
-            <li>Google AdMob (Google Mobile Ads SDK) data disclosure: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
-            <li>Firebase privacy information: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
+            <li>Google AdMob (Google Mobile Ads SDK) Data Disclosure: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+            <li>Firebase Privacy Information: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
         </ul>
-        <p>These external materials describe how each provider handles information. How information is collected, used, transmitted, and shared in our Apps is governed by this Policy and, where applicable, in-app explanations.</p>
 
-        <h3>9. Changes to This Privacy Policy</h3>
-        <p>We may revise this Policy as necessary due to changes in laws or App specifications. If we make material changes, we will notify users through the app or our website. The revised Policy takes effect when it is posted in the app or on the website, or on the effective date specified.</p>
-        <p>Last updated / Effective date: December 7, 2026</p>
+        <h3>8. Changes to This Privacy Policy</h3>
+        <p>We may revise this Policy as necessary due to changes in laws or App specifications. If we make material changes, we will notify users in advance through the App or our website. The revised Policy takes effect when posted in the App or on our website, or on the effective date specified.</p>
+
+        <h3>9. Operator Information, Contact, and Related Policies</h3>
+        <div class="info-box">
+            <p><strong>Operator / Seller:</strong> Bonsai Project / 盆栽企画</p>
+            <p><strong>Contact Email:</strong> <a href="mailto:bonsai.project.2026@gmail.com">bonsai.project.2026@gmail.com</a></p>
+            <p><strong>Target Applications &amp; Statutory Disclosures:</strong> <a href="https://mizotan.github.io/bonsaiproject/legal.html">Legal Portal</a> (<a href="https://mizotan.github.io/bonsaiproject/legal.html#tokushoho">Act on Specified Commercial Transactions</a>)</p>
+            <p><strong>Terms of Service:</strong> <a href="https://mizotan.github.io/terms/lo_terms.html">Terms of Service (English)</a> / <a href="https://mizotan.github.io/terms/">All Languages</a></p>
+        </div>
+        <p class="meta-date">Established: October 16, 2026 / Last Updated &amp; Effective: December 14, 2026</p>
     </div>
+
 </div>
 </body>
 </html>

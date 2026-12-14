@@ -5,155 +5,143 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>སྒེར་གསང་སྲིད་བྱུས་ (རྫོང་ཁ་/English) - Bonsai Project</title>
     <style>
-        body { font-family: 'Courier New', Courier, monospace, sans-serif; background-color: #000000; color: #00ff33; padding: 20px; margin: 0; line-height: 1.6; } 
-        .container { max-width: 650px; margin: 0 auto; } 
-        .back-link a { color: #00ff33; text-decoration: none; font-weight: bold; } 
-        .policy { font-size: 13px; color: #00cc22; } 
-        .policy h2 { font-size: 18px; border-bottom: 1px solid #00ff33; padding-bottom: 5px; color: #00ff33; text-shadow: 0 0 4px #00ff33; } 
-        .policy h3 { font-size: 14px; margin-top: 20px; color: #00ff33; } 
-        .policy a { color: #00ff33; text-decoration: underline; }
-        hr { border: 0; border-top: 1px dashed #00cc22; margin: 30px 0; }
-        /* 🟢 ベクタースキャン色の発光スクロールバー */
-        ::-webkit-scrollbar {
-          width: 8px;
-          background: #000000;
-        }
-        ::-webkit-scrollbar-track {
-          background: #000000;
-          border-left: 1px solid rgba(0, 255, 0, 0.2);
-        }
-        ::-webkit-scrollbar-thumb {
-          background: #008800;
-          border-radius: 4px;
-          box-shadow: 0 0 6px rgba(0, 255, 0, 0.6);
-          border: 1px solid #00FF00;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-          background: #00FF00;
-          box-shadow: 0 0 10px rgba(0, 255, 0, 0.9);
-        }
+        body { font-family: 'Courier New', Courier, monospace, sans-serif; background-color: #000000; color: #00ff33; padding: 20px; margin: 0; line-height: 1.7; }
+        .container { max-width: 680px; margin: 0 auto; }
+        .back-link { margin-bottom: 16px; display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; }
+        .back-link a { color: #00ff33; text-decoration: none; font-weight: bold; }
+        .back-link a:hover { text-decoration: underline; text-shadow: 0 0 4px #00ff33; }
+        .policy { font-size: 13px; color: #00cc22; }
+        .policy h2 { font-size: 18px; border-bottom: 1px solid #00ff33; padding-bottom: 6px; color: #00ff33; text-shadow: 0 0 4px #00ff33; margin-top: 24px; }
+        .policy h3 { font-size: 14px; margin-top: 22px; color: #00ff33; }
+        .policy a, .policy a:visited, .policy a:hover, .policy a:active { color: #00ff33; text-decoration: underline; }
+        .policy ul { padding-left: 22px; }
+        .policy li { margin-bottom: 8px; }
+        .info-box { background-color: rgba(0, 255, 51, 0.05); border: 1px solid #008800; padding: 12px 16px; border-radius: 4px; margin: 14px 0 20px 0; color: #00ff33; }
+        .info-box p { margin: 4px 0; }
+        .app-list { background-color: rgba(0, 255, 51, 0.05); border: 1px solid #008800; padding: 12px 16px 12px 34px; border-radius: 4px; margin: 10px 0 18px 0; }
+        .app-list li { margin-bottom: 5px; color: #00ff33; }
+        table.legal-table { width: 100%; border-collapse: collapse; margin: 14px 0 24px 0; font-size: 12.5px; }
+        table.legal-table th, table.legal-table td { border: 1px solid #008800; padding: 9px 10px; text-align: left; vertical-align: top; }
+        table.legal-table th { width: 32%; background-color: rgba(0, 255, 51, 0.08); color: #00ff33; font-weight: bold; }
+        table.legal-table td { color: #00cc22; }
+        hr { border: 0; border-top: 1px dashed #00cc22; margin: 32px 0; }
+        .meta-date { margin-top: 18px; color: #00ff33; font-weight: bold; }
+        .language-selection { margin-top: 40px; padding-top: 20px; border-top: 1px dashed #00cc22; }
+        .language-selection h3 { font-size: 14px; color: #00ff33; margin-bottom: 15px; }
+        .lang-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; font-size: 12px; }
+        .lang-grid a { color: #00ff33; text-decoration: none; padding: 4px 0; display: inline-block; }
+        .lang-grid a:hover { text-decoration: underline; text-shadow: 0 0 4px #00ff33; }
+        ::-webkit-scrollbar { width: 8px; background: #000000; }
+        ::-webkit-scrollbar-track { background: #000000; border-left: 1px solid rgba(0, 255, 0, 0.2); }
+        ::-webkit-scrollbar-thumb { background: #008800; border-radius: 4px; box-shadow: 0 0 6px rgba(0, 255, 0, 0.6); border: 1px solid #00FF00; }
+        ::-webkit-scrollbar-thumb:hover { background: #00FF00; box-shadow: 0 0 10px rgba(0, 255, 0, 0.9); }
     </style>
 </head>
 <body>
 <div class="container">
-    <div class="back-link"><a href="index.html">◀ RETURN TO HOME</a></div>
+    <div class="back-link"><a href="index.html">◀ RETURN TO HOME</a><a href="ja_privacy.html">🇯🇵 日本語（正文 / Authoritative）</a><a href="https://mizotan.github.io/bonsaiproject/legal.html">⚖️ LEGAL PORTAL</a></div>
     <div class="policy">
         <h2>སྒེར་གསང་སྲིད་བྱུས་ (རྫོང་ཁ་)</h2>
-        <p>Bonsai Project / 盆栽企画 ("ང་བཅས་" ཡང་ན་ "ང་བཅས་ཀྱི་") གིས་ ང་བཅས་ཀྱིས་བཟོ་བཏོན་འབད་དེ་ བྱིན་མི་ སི་མཊ་ཕོན་གྱི་ ཨེབ་ ("Apps") ཆ་མཉམ་ནང་ ལག་ལེན་པའི་བརྡ་དོན་ཚུ་ ག་དེ་སྦེ་ འཛིན་སྐྱོང་འཐབ་ནི་ཨིན་ནི་གི་སྐོར་ལས་ སྒེར་གསང་སྲིད་བྱུས་ འདི་ གཞི་བཙུགས་འབདཝ་ཨིན། (※ཁྲིམས་ཡིག་འདི་གི་འོག་ལུ་ཚུད་པའི་ ཨེབ་ཀྱི་ཐོ་ཡིག་ ཁ་གསལ་གྱི་དོན་ལུ་ <a href="index.html">གདོང་ཤོག་</a> ལུ་ གཟིགས་གནང་)།</p>
-        
-        <h3>1. བརྡ་དོན་བསྡུ་ལེན་དང་ དམིགས་དོན།</h3>
+        <p>Bonsai Project / 盆栽企画 (“ང་བཅས་” ཡང་ན་ “ང་བཅས་ཀྱི་”) གིས་ ཁྱབ་བསྒྲགས་དང་ གློག་རིམ་ནང་ཉོ་སྒྲུབ་ཡོད་པའི་ ང་བཅས་ཀྱི་འགྲུལ་འཕྲིན་གློག་རིམ་ཚུ་ (“གློག་རིམ་ཚུ་”) ནང་ལག་ལེན་པའི་བརྡ་དོན་འཛིན་སྐྱོང་འབད་ཐངས་སྐོར་ལུ་ སྒེར་གསང་སྲིད་བྱུས་འདི་ (“སྲིད་བྱུས་”) གཏན་འབེབས་བཟོཝ་ཨིན། སྲིད་བྱུས་འདི་གིས་ཁྱབ་པའི་གློག་རིམ་ཚུ་གི་ཐོ་ཡིག་ངོ་མ་གཟིགས་ནིའི་དོན་ལུ་ ང་བཅས་ཀྱི་ <a href="https://mizotan.github.io/bonsaiproject/legal.html">ཁྲིམས་ལུགས་དྲ་སྒོ་</a> ལུ་གཟིགས་གནང་།</p>
+
+        <h3>1. ལག་ལེན་ཁྱབ་ཚད་དང་ གཙོ་བོའི་སྐད་ཡིག</h3>
+        <p>སྲིད་བྱུས་འདི་ གློག་རིམ་ཚུ་ལག་ལེན་འཐབ་མི་ཆ་མཉམ་ལུ་འཇུགཔ་ཨིན། <a href="ja_privacy.html">སྲིད་བྱུས་འདི་གི་ཇ་པཱན་སྐད་ཡིག་གི་པར་གཞི་</a> དེ་ གཞུང་འབྲེལ་དང་ཁྲིམས་མཐུན་གྱི་ཡིག་ཆ་ཨིན། ཇ་པཱན་སྐད་ཡིག་གི་པར་གཞི་དང་ སྐད་སྒྱུར་གཞན་གང་རུང་བར་ན་ མ་མཐུན་པ་ཡང་ན་ གོ་དོན་ཁྱད་པར་བྱུང་པ་ཅིན་ གནད་དོན་ཆ་མཉམ་ནང་ ཇ་པཱན་སྐད་ཡིག་གི་པར་གཞི་དེ་གཙོ་བོར་འཛིན་ནི་ཨིན།</p>
+
+        <h3>2. ང་བཅས་ཀྱིས་བརྡ་དོན་བསྡུ་ལེན་དང་ ཕྱི་མི་ལུ་བགོ་བཤའ་རྐྱབ་ཐངས</h3>
+        <p>ང་བཅས་ཀྱིས་ ཁྱོད་ཀྱི་མིང་དང་ ཁ་བྱང་ ཡང་ན་འབྲེལ་བ་འཐབ་སའི་ཁ་གསལ་བཟུམ་ ཁྱོད་ཐད་ཀར་ངོས་འཛིན་འབད་ཚུགས་པའི་བརྡ་དོན་གང་ཡང་ ང་བཅས་རའི་སར་བར་ནང་ ཐད་ཀར་བསྡུ་ལེན་དང་ གསོག་འཇོག་མི་འབད། ང་བཅས་ཀྱི་གློག་རིམ་ཚུ་ནང་ རྩིས་ཐོ་ཐོ་འགོད་འབད་དགོཔ་མེདཔ་མ་ཚད་ ཁྱོད་ཀྱི་ཅ་ཆས་ནང་ས་གནས་གསོག་འཇོག་འབད་ཡོད་པའི་ བརྡ་བརྒྱུད་ཡིག་སྣོད་ཡང་ན་གློག་རིམ་གནད་སྡུད་ཚུ་ ནམ་ཡང་ཁྱོད་རང་གིས་འཛིན་སྐྱོང་དང་བཏོན་གཏང་ཚུགས།</p>
+        <p>ཁྲིམས་ལུགས་ཀྱིས་དགོས་མཁོ་བཀོད་པ་མ་གཏོགས་ ང་བཅས་ཀྱིས་ཐད་ཀར་ཐོབ་པའི་སྒེར་གྱི་གནད་སྡུད་གང་ཡང་ ཕྱི་མི་ལུ་བགོ་བཤའ་ཡང་ན་སྤྲོད་ནི་མེད། (ཁྱབ་བསྒྲགས་དང་ དངུལ་སྤྲོད་ དབྱེ་ཞིབ་ཀྱི་དོན་ལུ་ ཕྱི་མིའི་ SDK ཚུ་གིས་རང་བཞིན་གྱིས་གནད་སྡུད་བསྡུ་ལེན་དང་གཏང་ཐངས་སྐོར་ལུ་ དོན་ཚན་ 4 དང་ 7 ལུ་གཟིགས།)</p>
+
+        <h3>3. ཅ་ཆས་གནང་བ་དང་ AI ཁྱད་ཆོས་ དེ་ལས་ལག་ལེན་པའི་བར་གྱི་འབྲེལ་བ་ (འབྲེལ་ཡོད་གློག་རིམ་ཚུ་ལུ་རྐྱངམ་གཅིག)</h3>
         <ul>
-            <li><strong>ཅ་ཆས་དང་ ངོས་འཛིན་རྟགས་ཀྱི་བརྡ་དོན (ཁྱབ་བསྒྲགས་ཡོད་པའི་ཨེབ་ཚུ་རྐྱངམ་ཅིག):</strong> ཁྱབ་བསྒྲགས་སྟོན་མི་ཨེབ་ཚུ་ནང་, གསུམ་པའི་ ཁྱབ་བསྒྲགས་ཞབས་ཏོག་ (དཔེར་ན་ Google AdMob) གི་ SDK གིས་ ཁྱབ་བསྒྲགས་ཀྱི་ངོས་འཛིན་རྟགས་ (དཔེར་ན་ AAID) དང་ ཅ་ཆས་ཀྱི་བརྡ་དོན་ཚུ་ རང་བཞིན་གྱིས་ བསྡུ་ལེན་འབད་ནི་ཡོད། འདི་ ཁྱོད་ལུ་ འོས་འཚམས་ཡོད་པའི་ ཁྱབ་བསྒྲགས་སྟོན་ནི་དང་ གྲུབ་འབྲས་ཚད་འཇལ་ནིའི་དོན་ལུ་རྐྱངམ་ཅིག་ ལག་ལེན་འཐབ་ཨིནམ་དང་, ཁྱོད་རང་ ངོ་མ་ངོས་འཛིན་འབད་མི་ཚུགས།</li>
-            <li><strong>པར་ཆས་དང་ སྒྲ་འཛིན་གྱི་གནང་བ (འབྲེལ་ཡོད་ ཁྱད་ཆོས་ཡོད་མི་ ཨེབ་ཚུ་རྐྱངམ་ཅིག):</strong> པར་ཆས་ (camera) ཡང་ན་ སྒྲ་འཛིན་ (microphone) གྱི་ཁྱད་ཆོས་ཡོད་པའི་ ཨེབ་ཚུ་ནང་, གནང་བ་འདི་ཚུ་ ཨེབ་ཀྱི་ནང་ན་ གློག་བརྙན་ དབྱེ་དཔྱད་འབད་ནི་, བཅོས་མའི་འབྲས་བུ་སྟོན་ནི་, དང་ སྒྲ་དང་གློག་བརྙན་བཟུང་ནིའི་ (recording) དོན་ལུ་རྐྱངམ་ཅིག་ ལག་ལེན་འཐབ་ཨིན། ཁྱད་ཆོས་འདི་ཚུ་ དགོས་མཁོ་མེད་པའི་ ཨེབ་ཚུ་གིས་ ནམ་ཡང་ ཁྱོད་ཀྱི་པར་ཆས་དང་ སྒྲ་འཛིན་ནང་ འཛུལ་ཞུགས་མི་འབད། བསྡུ་ལེན་འབད་མི་ གནད་སྡུད་ཆ་མཉམ་ ཁྱོད་ཀྱི་ ཅ་ཆས་ནང་འཁོད་ (local) ལུ་རྐྱངམ་ཅིག་ བཟོ་སྦྱོར་འབདཝ་ལས་ ང་བཅས་ཀྱི་ སར་བར་ (servers) ནང་ ནམ་ཡང་ སྐྱེལ་བཙུགས་ (upload) མི་འབད།</li>
+            <li><strong>པར་ཆས་དང་ སྐད་བརྒྱུད་གནང་བ་ཚུ:</strong> པར་ཆས་ཡང་ན་སྐད་བརྒྱུད་ཁྱད་ཆོས་ཡོད་པའི་གློག་རིམ་ཚུ་ནང་ གནང་བ་འདི་ཚུ་ གློག་རིམ་ནང་བརྙན་འཕྲིན་དབྱེ་ཞིབ་དང་ དམིགས་བསལ་རྣམ་པ་ དེ་ལས་སྒྲ་བཟུང་ནིའི་དོན་ལུ་རྐྱངམ་གཅིག་ལག་ལེན་འཐབ་ཨིན། ཁྱད་ཆོས་འདི་ཚུ་མི་དགོ་པའི་གློག་རིམ་ཚུ་གིས་ ཁྱོད་ཀྱི་པར་ཆས་ཡང་ན་སྐད་བརྒྱུད་ལུ་འཛུལ་སྤྱོད་མི་འབད།</li>
+            <li><strong>AI དང་ Machine Learning ཁྱད་ཆོས་ཚུ:</strong> MediaPipe བཟུམ་གྱི་ machine learning ཡང་ན་ AI འཕྲུལ་རིག་ལག་ལེན་འཐབ་པའི་གློག་རིམ་ཚུ་ནང་ ཁྱད་ཆོས་སྤྲོད་ནིའི་དོན་ལུ་དགོས་མཁོ་ཡོད་ཚད་ཀྱི་ ནང་འཇུག་གནད་སྡུད་ (པར་ཆས་ཀྱི་པར་ བརྙན་འཕྲིན་ སྒྲ་ ཡིག་གཟུགས་) ཚུ་ ཁྱོད་ཀྱི་ཅ་ཆས་ནང་རང་དབྱེ་ཞིབ་དང་ལས་སྦྱོར་འབད་འོང་། ཅ་ཆས་ནང་ཆ་ཚང་ལས་སྦྱོར་འབད་བའི་ཁྱད་ཆོས་ཚུ་གི་དོན་ལུ་ ནང་འཇུག་གནད་སྡུད་དང་གྲུབ་འབྲས་ཚུ་ ང་བཅས་ཀྱི་སར་བར་ལུ་མི་གཏང་། གལ་སྲིད་ཕྱིའི་སར་བར་ནང་གནད་སྡུད་ལས་སྦྱོར་འབད་བའི་ cloud AI ཁྱད་ཆོས་སྤྲོད་པ་ཅིན་ གཏང་རྒྱུའི་གནད་སྡུད་དང་ ལེན་མཁན་ དེ་ལས་དམིགས་ཡུལ་སྐོར་ལུ་ གློག་རིམ་ནང་ཡང་ན་སྲིད་བྱུས་འདི་ནང་སྔོན་བརྡ་སྤྲོད་ནི་ཨིན།</li>
+            <li><strong>ལག་ལེན་པའི་བར་གྱི་འབྲེལ་བ་དང་ བགོ་བཤའི་ཁྱད་ཆོས་ཚུ:</strong> ཡོངས་འབྲེལ་ཡང་ན་ ཅ་ཆས་ཀྱི་བརྡ་འཕྲིན་ཁྱད་ཆོས་ (དཔེར་ན་ Wi-Fi, Bluetooth, ཉེ་འདབས་འབྲེལ་བ་ ཡང་ན་ OS བགོ་བཤའ་) བརྒྱུད་དེ་ ལག་ལེན་པ་ཚུ་གིས་བརྡ་དོན་བརྗེ་སོར་ཡང་ན་བགོ་བཤའ་འབད་ཆོག་པའི་གློག་རིམ་ཚུ་ནང་ ལག་ལེན་པ་རང་གི་ལཱ་ལུ་བརྟེན་ཏེ་གནད་སྡུད་གཏང་འོང་། ང་བཅས་ཀྱིས་འདི་བཟུམ་བགོ་བཤའ་འབད་བའི་གནད་སྡུད་ཚུ་ ང་བཅས་ཀྱི་སར་བར་ནང་རྟག་བརྟན་གསོག་འཇོག་མི་འབད། བགོ་བཤའི་ཁྱད་ཆོས་ལག་ལེན་འཐབ་སྐབས་ སྒེར་གྱི་ཡང་ན་གསང་བའི་བརྡ་དོན་འཛོལ་བའི་སྒོ་ལས་མ་གཏང་ནིར་དྲན་ཤེས་བསྟེན་གནང་།</li>
         </ul>
-        
-        <h3>2. རུབ་སྤྱོད་འབད་ནི་, གསང་ཡིག་བཟོ་ནི་, དང་ བཏོན་གཏང་ནིའི་སྐོར་ལས།</h3>
+
+        <h3>4. ཁྱབ་བསྒྲགས་དང་ དབྱེ་ཞིབ་ དེ་ལས་གློག་རིམ་ནང་ཉོ་སྒྲུབ་ཀྱི་དོན་ལུ་ ཕྱི་མིའི་ SDK ཚུ་ (འབྲེལ་ཡོད་གློག་རིམ་ཚུ་ལུ་རྐྱངམ་གཅིག)</h3>
+        <p>ཁྱབ་བསྒྲགས་སྟོན་ནི་ (བེ་ནར་དང་ བར་མཚམས་ཁྱབ་བསྒྲགས་ དེ་ལས་གནས་སྐབས་ཁྱད་ཆོས་ཁ་ཕྱེ་བའི་བྱ་དགའི་ཁྱབ་བསྒྲགས་ཚུ་རྩིས་ཏེ་) དང་ གློག་རིམ་སྤུས་ཚད་ཡར་དྲག་ སྐྱོན་བཅོས་ གྲངས་རྩིས་དབྱེ་ཞིབ་ དེ་ལས་གློག་རིམ་ནང་ཉོ་སྒྲུབ་ལས་སྦྱོར་འབད་ནིའི་དོན་ལུ་ ང་བཅས་ཀྱི་གློག་རིམ་ཚུ་གིས་ Google LLC དང་ཞབས་ཏོག་སྤྲོད་མི་གཞན་གྱི་ཕྱི་མིའི་ SDK ཚུ་ (དཔེར་ན་ Google AdMob, Google Play Billing, Firebase) ལག་ལེན་འཐབ་འོང་།</p>
+        <p>ཕྱི་མིའི་ SDK འདི་ཚུ་གིས་ ཁྱབ་བསྒྲགས་སྟོན་ནི་དང་ཚད་གཞལ་ནི་ མགོ་སྐོར་སྔོན་འགོག་ སྐྱོན་དབྱེ་ཞིབ་ དེ་ལས་དངུལ་སྤྲོད་ལས་སྦྱོར་གྱི་དོན་ལུ་ ཁྱབ་བསྒྲགས་ངོས་འཛིན་ཨང་ (དཔེར་ན་ AAID) དང་ ཅ་ཆས་དང་གློག་རིམ་གྱི་བརྡ་དོན་ ལག་ལེན་གྲངས་རྩིས་ ལག་ལེན་ཐོ་དེབ་ གློག་རིམ་འགག་པའི་གནད་སྡུད་ དེ་ལས་བརྟག་དཔྱད་བརྡ་དོན་ཚུ་ རང་བཞིན་གྱིས་བསྡུ་ལེན་དང་གཏང་འོང་། SDK བརྒྱུད་དེ་གཏང་བའི་གནད་སྡུད་ཚུ་ གཏང་བའི་སྐབས་ HTTPS བཟུམ་གྱི་ཉེན་སྲུང་ལམ་ལུགས་ཀྱིས་གསང་སྡོམ་འབདཝ་ཨིན།</p>
+        <p>ཕྱི་མིའི་ SDK ཚུ་གིས་ནང་འཁོད་ལུ་བསྡུ་ལེན་དང་ལག་ལེན་འཐབ་པའི་ཐབས་ལམ་དང་གནད་སྡུད་རྣམ་གྲངས་ངོ་མ་ཚུ་ ང་བཅས་ཀྱིས་ཆ་ཚང་ཞིབ་དཔྱད་ཡང་ན་ཚད་འཛིན་འབད་མི་ཚུགསཔ་ལས་ འདི་བཟུམ་གྱི་འཛིན་སྐྱོང་དེ་ ཞབས་ཏོག་སྤྲོད་མི་རེ་རེའི་ཡོངས་བསྒྲགས་སྒེར་གསང་སྲིད་བྱུས་དང་གནད་སྡུད་གསལ་སྟོན་གྱིས་སྐྱོང་ཨིན་ (དོན་ཚན་ 7 ནང་གི་གཞུང་འབྲེལ་འབྲེལ་མཐུད་ཚུ་ལུ་གཟིགས)།</p>
+        <p>ཁྱོད་ཀྱིས་ཁྱོད་རའི་ཅ་ཆས་སྒྲིག་སྟངས་ (སྒྲིག་སྟངས་ &gt; Google &gt; ཁྱབ་བསྒྲགས་) ནང་ སྒེར་དམིགས་ཁྱབ་བསྒྲགས་བཀག་ཚུགས། ཅ་ཆས་ཡང་ན་སྟེགས་བུའི་སྒེར་གསང་སྒྲིག་སྟངས་ (དཔེར་ན་ རྗེས་འདེད་འགོག་པ་) ངོས་འཛིན་བྱུང་པ་ཅིན་ ང་བཅས་ཀྱིས་དེ་ལུ་བརྩི་འཇོག་འབད་དེ་ དེ་དང་མཐུན་པར་གནད་སྡུད་བསྡུ་ལེན་ཚད་འཛིན་འབདཝ་ཨིན།</p>
+        <p>གློག་རིམ་ནང་ཉོ་སྒྲུབ་ཡོད་པའི་གློག་རིམ་ཚུ་ནང་ ང་བཅས་ཀྱིས་ <strong>ཐེངས་གཅིག་ཉོ་སྒྲུབ་དང་ མི་རྫོགས་པའི་ (non-consumable) ཉོ་སྒྲུབ་རྐྱངམ་གཅིག་</strong> (དཔེར་ན་ ཁྱབ་བསྒྲགས་བཏོན་གཏང་ནི་ཡང་ན་ཁྱད་ཆོས་ཁ་ཕྱེ་ནི་) སྤྲོདཔ་ཨིན། ང་བཅས་ཀྱིས་ བསྐྱར་འཁོར་མངགས་ཉོ་དང་ རང་བཞིན་བསྐྱར་གསོ་ ཡང་ན་ gacha བཟུམ་གྱི་སྟེས་དབང་དངུལ་སྤྲོད་ལམ་ལུགས་མི་སྤྲོད། ཉོ་སྒྲུབ་མཇུག་བསྡུ་ནི་དང་ ཉོ་སྒྲུབ་ལོ་རྒྱུས་དང་ཆོག་ཐམ་བདེན་དཔྱད་ ཉོ་སྒྲུབ་བསྐྱར་གསོ་ དེ་ལས་དངུལ་ཕྱིར་སློག་ཡང་ན་ཆ་མེད་བཏང་བ་ཞིབ་དཔྱད་འབད་ནིའི་དོན་ལུ་ དངུལ་སྤྲོད་གནས་སྟངས་དེ་ Google Play Billing བརྒྱུད་དེ་ལས་སྦྱོར་འབདཝ་ཨིན། བདེན་དཔྱད་འབད་ཚར་བའི་ཉོ་སྒྲུབ་གནས་སྟངས་དེ་ ཁྱབ་བསྒྲགས་མེད་པའི་ཐབས་ལམ་དང་ཁ་ཕྱེ་བའི་ཁྱད་ཆོས་ཚུ་ དྲ་ཐོག་མེད་པར་ཡང་ལག་ལེན་འཐབ་ཚུགས་ནིའི་དོན་ལུ་ ཁྱོད་ཀྱི་ཅ་ཆས་ནང་ས་གནས་གསོག་འཇོག་ (དཔེར་ན་ local storage) འབད་དེ་ དྲ་ཐོག་ལུ་གློག་རིམ་ཁ་ཕྱེ་བ་ཡང་ན་མུ་མཐུད་སྐབས་ Google Play དང་མཉམ་རང་བཞིན་མཉམ་སྒྲིག་འབདཝ་ཨིན། ཁྱབ་བསྒྲགས་བཏོན་གཏང་ནིའི་ཉོ་སྒྲུབ་ལག་ལེན་ནང་ཡོད་རིང་ ཁྱབ་བསྒྲགས་གང་ཡང་མི་སྟོན། ང་བཅས་ཀྱིས་ནམ་ཡང་ཁྱོད་ཀྱི་བུན་ཤོག་ཡང་ན་དངུལ་ཁང་རྩིས་ཐོའི་ཁ་གསལ་ཐད་ཀར་ལེན་ནི་དང་གསོག་འཇོག་མི་འབད།</p>
+
+        <h3>5. ཡུ་རོབ་དཔལ་འབྱོར་མངའ་ཁོངས་ (EEA) དང་ དབྱིན་ཇི་རྒྱལ་ཁབ་ཀྱི་ལག་ལེན་པ་ཚུ</h3>
+        <p>EEA དང་དབྱིན་ཇི་རྒྱལ་ཁབ་ནང་སྡོད་མི་ལག་ལེན་པ་ཚུ་གི་དོན་ལུ་ ང་བཅས་ཀྱིས་འབྲེལ་ཡོད་གནད་སྡུད་སྲུང་སྐྱོབ་ཁྲིམས་ལུགས་ (དཔེར་ན་ GDPR) དང་འཁྲིལ་ཏེ་ Google User Messaging Platform (UMP) SDK ཡང་ན་འདྲ་མཚུངས་ལག་ཆས་བརྒྱུད་དེ་ ཁྱབ་བསྒྲགས་སྟོན་ནི་དང་གནད་སྡུད་ལས་སྦྱོར་གྱི་ངོས་ལེན་འཛིན་སྐྱོང་འབདཝ་ཨིན། ཁྱོད་ཀྱིས་ནམ་ཡང་གློག་རིམ་ནང་ཡང་ན་ཅ་ཆས་སྒྲིག་སྟངས་ནང་ ཁྱོད་རའི་ངོས་ལེན་ཕྱིར་འཐེན་ཡང་ན་བསྒྱུར་བཅོས་འབད་ཚུགས།</p>
+
+        <h3>6. ཕྱིའི་ཞབས་ཏོག་དང་ དེ་ཚུའི་སྲིད་བྱུས་བསྒྱུར་བཅོས</h3>
+        <p>ང་བཅས་ཀྱིས་ལག་ལེན་འཐབ་པའི་ AI འཕྲུལ་རིག་དང་ SDK ཁྱབ་བསྒྲགས་ དངུལ་སྤྲོད་ དབྱེ་ཞིབ་ དེ་ལས་ཕྱིའི་ཞབས་ཏོག་གཞན་ཚུ་ནང་ ཞབས་ཏོག་སྤྲོད་མི་གིས་ཁྱད་ཚད་དང་ ཁྱད་ཆོས་ བསྡུ་ལེན་/གཏང་ཐངས་ ཁྲིམས་ཡིག་ ཡང་ན་སྒེར་གསང་སྲིད་བྱུས་དུས་མཐུན་བཟོ་སྐབས་ བརྡ་དོན་འཛིན་སྐྱོང་ཐངས་འགྱུར་འོང་། ང་བཅས་ཀྱིས་ཞབས་ཏོག་སྤྲོད་མིའི་ཡོངས་བསྒྲགས་བརྡ་དོན་དང་ ང་བཅས་ཀྱི་གློག་རིམ་ལག་བསྟར་ཞིབ་དཔྱད་འབད་དེ་ གལ་ཆེའི་འགྱུར་བ་བྱུང་པ་ཅིན་ སྲིད་བྱུས་འདི་དང་ གློག་རིམ་ནང་གི་འགྲེལ་བཤད་ སྟེགས་བུའི་གསལ་སྟོན་ཚུ་དུས་མཐུན་བཟོ་སྟེ་ དགོས་ངེས་ཀྱི་བརྡ་ལན་ཡང་ན་ངོས་ལེན་ཞུཝ་ཨིན། ལག་བསྟར་འགོ་འཛུགས་ཚེས་གྲངས་གོང་ལུ་དགོས་ངེས་ཀྱི་རིམ་པ་མཇུག་བསྡུ་མ་ཚུགས་པ་ཅིན་ འབྲེལ་ཡོད་ཁྱད་ཆོས་དེ་གནས་སྐབས་བཀག་སྡོམ་ཡང་ན་ཚད་འཛིན་འབད་འོང་།</p>
+
+        <h3>7. ཕྱིའི་ཞབས་ཏོག་ཚུ་གི་གཞུང་འབྲེལ་སྲིད་བྱུས་དང་ གནད་སྡུད་གསལ་སྟོན</h3>
+        <p>ཕྱིའི་ཞབས་ཏོག་སྤྲོད་མི་ཚུ་གིས་བརྡ་དོན་འཛིན་སྐྱོང་འབད་ཐངས་ཁ་གསལ་གྱི་དོན་ལུ་ ཁོང་གི་གཞུང་འབྲེལ་ཡིག་ཆ་ཚུ་ལུ་གཟིགས་གནང་།</p>
         <ul>
-            <li><strong>གསུམ་པ་ལུ་ རུབ་སྤྱོད་འབད་ནི:</strong> ཁྲིམས་ཀྱིས་ དགོས་མཁོ་ཡོདཔ་མ་གཏོགས་ ང་བཅས་ཀྱིས་ སྒེར་གྱི་གནད་སྡུད་ཚུ་ གསུམ་པ་ལུ་ བགོ་བཤའ་ མི་རྐྱབ།</li>
-            <li><strong>གནད་སྡུད་ ཉེན་སྲུང་:</strong> ཁྱབ་བསྒྲགས་ SDKs བརྒྱུད་དེ་ གཏང་མི་ གནད་སྡུད་ཚུ་ ཉེན་སྲུང་ཡོད་པའི་ གཏོང་ལེན་ལམ་ལུགས་ (དཔེར་ན་ HTTPS) ལག་ལེན་འཐབ་སྟེ་ གསང་ཡིག་བཟོ་སྟེ་ (encrypted) གཏངམ་ཨིན།</li>
-            <li><strong>གནད་སྡུད་ བཏོན་གཏང་ནི:</strong> ང་བཅས་ཀྱི་ ཨེབ་ཚུ་ རྩིས་ཁྲ་ཐོ་བཀོད་ (account registration) འབད་མི་དགོཔ་དང་, ང་བཅས་ཀྱི་ སར་བར་ནང་ ལག་ལེན་པའི་གནད་སྡུད་ ག་ཅི་ཡང་ མི་བཞག། ཅ་ཆས་ནང་ སྲུང་བཞག་འབད་ཡོད་པའི་ བརྡ་བརྒྱུད་ཡིག་སྣོད་ (media files) ཡང་ན་ ཨེབ་ཀྱི་གནད་སྡུད་ཚུ་ ལག་ལེན་པ་རང་གིས་ ནམ་རུང་ འཛིན་སྐྱོང་དང་ བཏོན་གཏང་ (delete) ཚུགས།</li>
+            <li>Google སྒེར་གསང་སྲིད་བྱུས: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+            <li>Google AdMob གནད་སྡུད་གསལ་སྟོན་ (Google Mobile Ads SDK): <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+            <li>Firebase སྒེར་གསང་བརྡ་དོན: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
         </ul>
-        
-        <h3>3. ཁས་ལེན་མེད་པ།</h3>
-        <p>ཨེབ་ཚུ་ ལག་ལེན་འཐབ་པའི་ རྒྱུ་མཚན་གྱིས་ འབྱུང་མི་ གནོད་སྐྱོན་ ཡང་ན་ བྱ་སྟབས་མ་བདེཝ་ ག་ཅི་ལུ་ཡང་ ང་བཅས་ལུ་ འགན་འཁྲི་མེད། ཨེབ་ཆ་མཉམ་ སྤྲོ་སྟོན་གྱི་ དོན་ལུ་རྐྱངམ་ཅིག་ བྱིནམ་ཨིན།</p>
-        
-        <h3>4. འབྲེལ་བ་འཐབ་ས།</h3>
-        <p>དྲི་བ་ ཡང་ན་ འདྲི་དཔྱད་ ག་ཅི་ཡོད་རུང་ bonsai.project.2026@gmail.com ལུ་ འབྲེལ་བ་འཐབ་གནང་།</p>
 
-        <hr style="margin: 30px 0; border: 0; border-top: 1px solid #00ff33;">
+        <h3>8. སྒེར་གསང་སྲིད་བྱུས་འདི་བསྒྱུར་བཅོས</h3>
+        <p>ཁྲིམས་ལུགས་ཡང་ན་གློག་རིམ་གྱི་ཁྱད་ཚད་འགྱུར་བ་ལུ་བརྟེན་ཏེ་ དགོས་མཁོ་དང་འཁྲིལ་ང་བཅས་ཀྱིས་སྲིད་བྱུས་འདི་བསྒྱུར་བཅོས་འབད་འོང་། གལ་ཆེའི་འགྱུར་བ་ཚུ་གི་དོན་ལུ་ གློག་རིམ་ཡང་ན་ང་བཅས་ཀྱི་དྲ་ཚིགས་བརྒྱུད་དེ་ལག་ལེན་པ་ཚུ་ལུ་སྔོན་བརྡ་སྤྲོད་ནི་ཨིན། བསྒྱུར་བཅོས་འབད་བའི་སྲིད་བྱུས་དེ་ ཡོངས་བསྒྲགས་འབད་བའི་སྐབས་ཡང་ན་གཏན་འབེབས་ཚེས་གྲངས་ལས་འགོ་བཙུགས་ཏེ་ནུས་པ་ཐོནམ་ཨིན།</p>
 
-        <h3>■ ཁ་སྐོང་དོན་ཚན།</h3>
-        <p>འོག་གི་དོན་ཚན་ཚུ་གིས་ ལྟག་གི་ དོན་ཚན་ཚུ་ལུ་ ཁ་སྐོང་རྐྱབཔ་ཨིནམ་དང་, འབྲེལ་ཡོད་ ཁྱད་ཆོས་ཡོད་མི་ ཨེབ་ཚུ་ལུ་རྐྱངམ་ཅིག་ འཇུག་སྤྱོད་འབདཝ་ཨིན།</p>
-
-        <h3>5. ལག་ལེན་དབྱེ་དཔྱད་དང་ དངུལ་སྤྲོད་འཛིན་སྐྱོང་གི་ ཁ་སྐོང་ (འབྲེལ་ཡོད་ཨེབ་ཚུ་རྐྱངམ་ཅིག)</h3>
-        <p>ཁྱབ་བསྒྲགས་སྟོན་མི་ ཨེབ་ཚུ་ནང་, ང་བཅས་ཀྱི་ གསུམ་པའི་ ཁྱབ་བསྒྲགས་ཞབས་ཏོག་ བྱིན་མི་ Google LLC (Google AdMob) གི་ SDK གིས་ ཁྱབ་བསྒྲགས་ཀྱི་ངོས་འཛིན་རྟགས་ (དཔེར་ན་ AAID) དང་ ཅ་ཆས་ཀྱི་བརྡ་དོན་ཚུ་ རང་བཞིན་གྱིས་ བསྡུ་ལེན་འབད་ནི་ཡོད། དེ་མ་ཚད་, ཨེབ་ཀྱི་ སྤུས་ཚད་ཡར་དྲག་གཏང་ནི་, སྐྱོན་བཅོས་ནི་, དང་ ལག་ལེན་གྱི་ གནས་སྡུད་དབྱེ་དཔྱད་འབད་ནིའི་དོན་ལུ་, Google གིས་ བྱིན་མི་ གནད་སྡུད་བསྡུ་ལེན་ལམ་ལུགས་ (དཔེར་ན་ Firebase) བརྒྱུད་དེ་ ཨེབ་ཀྱི་ ལག་ལེན་ཐོ་ཡིག་དང་ འཐུས་ཤོར་གནད་སྡུད་ཚུ་ བསྡུ་ལེན་འབད་ནི་ཡོད། བརྡ་དོན་འདི་ཚུ་ ཁྱོད་ཀྱི་མིང་ ཡང་ན་ ཁ་བྱང་ལ་སོགས་པ་ ཁྱོད་ངོ་མ་ངོས་འཛིན་འབད་མི་ཚུགས་པའི་ བརྡ་དོན་དང་གཅིག་ཁར་ མི་མཐུད་ནི་དང་, ཁྱབ་བསྒྲགས་སྟོན་ནི་དང་ ཨེབ་ཀྱི་ གྲུབ་འབྲས་ཚད་འཇལ་ནི་དང་ ལེགས་བཅོས་འབད་ནིའི་དོན་ལུ་རྐྱངམ་ཅིག་ ལག་ལེན་འཐབ་ཨིན།</p>
-        <p>ལག་ལེན་པ་ཚུ་གིས་ ཅ་ཆས་ཀྱི་ སྒྲིག་སྟངས་ (Settings &gt; Google &gt; Ads) ལས་ རང་དོན་གྱི་ ཁྱབ་བསྒྲགས་ (personalized ads) མི་བཏུབ་བཟོ་ཚུགས། དེ་ལས་, ཅ་ཆས་ ཡང་ན་ སྡིངས་ཆ་གིས་ བྱིན་མི་ སྒེར་གསང་ སྲུང་སྐྱོབ་ཀྱི་ སྒྲིག་སྟངས་ (དཔེར་ན་ རྗེས་འདེད་མི་འབད་ནིའི་ སྒྲིག་སྟངས་) ཚུ་ ཡོད་པ་ཅིན་, སྒྲིག་སྟངས་དེ་ལུ་ བརྩི་འཇོག་འབད་དེ་ གནད་སྡུད་བསྡུ་ལེན་ འོས་འཚམས་སྦེ་ བཀག་དམ་འབདཝ་ཨིན། ཁ་གསལ་གྱི་དོན་ལུ་ Google གི་ སྒེར་གསང་སྲིད་བྱུས་ལུ་ གཟིགས་གནང་།</p>
-        <p>གློག་རིག་མཉེན་ཆས་ནང་ཉོ་སྒྲུབ་ (ཁྱབ་བསྒྲགས་བཏོན་གཏང་ནི་ ཡང་ན་ ཁྱད་ཆོས་ཁ་ཕྱེ་ནི་གི་དོན་ལུ་ ཐེངས་གཅིག་ཉོ་སྒྲུབ་) བྱིན་མི་ མཉེན་ཆས་ཚུ་ནང་ ཉོ་སྒྲུབ་ལག་ལེན་འཐབ་ནི་ ཉོ་སྒྲུབ་ལོ་རྒྱུས་དང་ཆོག་ཐམ་བདེན་དཔྱད་འབད་ནི་ ཉོ་སྒྲུབ་སླར་གསོ་འབད་ནི་ དེ་ལས་ དངུལ་ལོག་སྤྲོད་དང་ཆ་མེད་གཏང་པའི་གནས་སྟངས་བརྟག་དཔྱད་འབད་ནིའི་དོན་ལུ་ Google Play གི་དངུལ་སྤྲོད་ལམ་ལུགས་ (Google Play Billing) བརྒྱུད་དེ་ དངུལ་སྤྲོད་གནས་སྟངས་ཀྱི་བརྡ་དོན་ལག་ལེན་འཐབ་ཨིན། བདེན་དཔྱད་འབད་ཚར་བའི་ཉོ་སྒྲུབ་གནས་སྟངས་དེ་ ཨོཕ་ལའིན་གནས་སྟངས་ནང་ཡང་ ཁྱབ་བསྒྲགས་མེད་པར་ལག་ལེན་འཐབ་ཚུགས་ནིའི་དོན་ལུ་ ཁྱོད་ཀྱི་ཐབས་འཕྲུལ་ནང་ལུ་གསོག་འཇོག་འབད་དེ་ ཨོན་ལའིན་ནང་མཉེན་ཆས་འགོ་བཙུགས་པའམ་ལོག་ཕྱེ་བའི་སྐབས་ Google Play དང་མཉམ་དུ་རང་བཞིན་གྱིས་བསྟུན་སྒྲིག་འབད་ཨིན། ཁྱབ་བསྒྲགས་མེད་པའི་ཉོ་སྒྲུབ་ལག་ལེན་འཐབ་བཞིན་པའི་སྐབས་ ཁྱབ་བསྒྲགས་མི་སྟོན། ང་བཅས་ཀྱིས་ཁྱོད་ཀྱི་དངུལ་ཁང་བྱང་བུའམ་རྩིས་ཁྲའི་བརྡ་དོན་ཐད་ཀར་དུ་མི་ལེན་ཞིང་མི་གསོག་ཨིན།</p>
-
-        <h3>6. བཅོས་མའི་རིག་རྩལ་ (AI) ལག་ལེན་འཐབ་མི་ ཁྱད་ཆོས་ཚུ་ནང་ གནད་སྡུད་བཟོ་སྦྱོར (འབྲེལ་ཡོད་ཨེབ་ཚུ་རྐྱངམ་ཅིག)</h3>
-        <p>MediaPipe ལ་སོགས་པའི་ འཕྲུལ་ཆས་ལྷབ་སྦྱོང་ (machine learning) ཡང་ན་ བཅོས་མའི་རིག་རྩལ་ (AI) གི་ ཁྱད་ཆོས་ཚུ་ཡོད་པའི་ ཨེབ་ཚུ་ནང་, ཁྱད་ཆོས་བྱིན་ནིའི་དོན་ལུ་ དགོས་མཁོ་ཡོད་པའི་ ཚད་ཚུན་ཚོད་, ཅ་ཆས་ནང་འཁོད་ལུ་ པར་ཆས་ཀྱི་པར་, གློག་བརྙན་, སྒྲ་, ཚིག་ཡིག་ ལ་སོགས་པའི་ བཙུགས་མི་ གནད་སྡུད་ཚུ་ དབྱེ་དཔྱད་དང་ བཟོ་སྦྱོར་འབད་ནི་ཡོད།</p>
-        <p>ཅ་ཆས་ནང་འཁོད་ལུ་ བཟོ་སྦྱོར་ཚར་མི་ ཁྱད་ཆོས་ཚུ་གི་དོན་ལུ་, བཙུགས་མི་ པར་/གློག་བརྙན་/སྒྲ་ དང་ དེ་གི་དབྱེ་དཔྱད་གྲུབ་འབྲས་ཚུ་ ང་བཅས་ཀྱི་ སར་བར་ནང་ མི་གཏང་། དེ་འབདཝ་ད་, ལག་ལེན་འཐབ་མི་ SDKs ཡང་ན་ ཕྱི་ཁའི་ཞབས་ཏོག་གི་ ཁྱད་ཆོས་ཚུ་དང་འཁྲིལ་ཏེ་, ཁྱད་ཆོས་བྱིན་ནི་, དཔེ་གསར་བཟོ་ནི་, གྲུབ་འབྲས་ཚད་འཇལ་ནི་, དང་ སྐྱོན་དབྱེ་དཔྱད་འབད་ནིའི་ དོན་ལུ་, ཅ་ཆས་ཀྱི་བརྡ་དོན་, ཨེབ་ཀྱི་བརྡ་དོན་, ལག་ལེན་གྱི་གནས་སྡུད་, བརྟག་དཔྱད་བརྡ་དོན་ལ་སོགས་པ་ཚུ་ ཞབས་ཏོག་བྱིན་མི་ལུ་ གཏང་ནི་ཡོད།</p>
-        <p>སྤྲིན་གྱི་ (cloud-based) བཅོས་མའི་རིག་རྩལ་ཞབས་ཏོག་ ལག་ལེན་འཐབ་སྟེ་, བཙུགས་མི་ གནད་སྡུད་ ཆ་ཚང་ངམ་ ཡང་ན་ ཆ་ཤས་ཅིག་ ཕྱི་ཁའི་ སར་བར་ནང་ བཟོ་སྦྱོར་འབད་མི་ ཁྱད་ཆོས་བྱིན་པ་ཅིན་, གཏང་དགོ་པའི་ བརྡ་དོན་, ལེན་མི་, དང་ ལག་ལེན་གྱི་ དམིགས་དོན་ ལ་སོགས་པའི་ དགོས་མཁོ་ཡོད་པའི་ བརྡ་དོན་ཚུ་ ཨེབ་ནང་གི་ འགྲེལ་བཤད་ ཡང་ན་ སྲིད་བྱུས་འདི་བརྒྱུད་དེ་ སྔོན་མ་ལས་ བྱིན་ནི་ཨིན།</p>
-        <p>གནད་སྡུད་བཟོ་སྦྱོར་གྱི་ ཚད་གཞི་ངོ་མ་འདི་ ཨེབ་རེ་རེ་ནང་ཡོད་པའི་ ཁྱད་ཆོས་, འཕྲུལ་རིག་ དང་ སྒྲིག་སྟངས་ཚུ་དང་འཁྲིལ་ཏེ་ སོ་སོ་འོང་།</p>
-
-        <h3>7. ཡུ་རོབ་དཔལ་འབྱོར་མངའ་ཁོངས་ (EEA) དང་ ཡུ་ཀེ་ (UK) ནང་ སྡོད་མི་ཚུ་གི་དོན་ལུ།</h3>
-        <p>EEA དང་ ཡུ་ཀེ་ནང་ སྡོད་མི་ ལག་ལེན་པ་ཚུ་གི་དོན་ལུ་, འཇུག་སྤྱོད་ཡོད་པའི་ གནད་སྡུད་སྲུང་སྐྱོབ་ཁྲིམས་ (GDPR ལ་སོགས་པ་) དང་འཁྲིལ་ཏེ་, Google User Messaging Platform (UMP) SDK ལ་སོགས་པ་ ལག་ལེན་འཐབ་སྟེ་ ཁྱབ་བསྒྲགས་སྟོན་ནི་དང་ གནད་སྡུད་བཟོ་སྦྱོར་གྱི་ གནང་བ་འཛིན་སྐྱོང་ འོས་འཚམས་སྦེ་ འབདཝ་ཨིན། ལག་ལེན་པ་ཚུ་གིས་ ནམ་རུང་ ཨེབ་ནང་ ཡང་ན་ ཅ་ཆས་ཀྱི་ སྒྲིག་སྟངས་ལས་ གནང་བ་ཕྱིར་འཐེན་ ཡང་ན་ བསྒྱུར་བཅོས་འབད་ཚུགས།</p>
-
-        <h3>8. ཕྱི་ཁའི་ཞབས་ཏོག་གི་ ཁྱད་ཆོས་དང་ སྲིད་བྱུས་ བསྒྱུར་བཅོས་ལུ་ དང་ལེན།</h3>
-        <p>ང་བཅས་ཀྱིས་ ལག་ལེན་འཐབ་མི་ བཅོས་མའི་རིག་རྩལ་ (AI), SDKs, ཁྱབ་བསྒྲགས་ཞབས་ཏོག་, དབྱེ་དཔྱད་ཞབས་ཏོག་ དང་ ཕྱི་ཁའི་ཞབས་ཏོག་གཞན་ཚུ་གི་སྐོར་ལས་, བྱིན་མི་གིས་ ཁྱད་ཆོས་, ལས་འགན་, གནད་སྡུད་ བསྡུ་ལེན་/བཟོ་སྦྱོར་/གཏོང་ལེན་གྱི་ ཐབས་ལམ་, ཞབས་ཏོག་གི་ཁྲིམས་ཡིག་ ཡང་ན་ སྒེར་གསང་སྲིད་བྱུས་ ལ་སོགས་པ་ བསྒྱུར་བཅོས་འབད་བའི་སྐབས་, བརྡ་དོན་ འཛིན་སྐྱོང་འབད་ཐངས་ལུ་ཡང་ བསྒྱུར་བཅོས་འགྱོ་ནི་ཡོད།</p>
-        <p>ང་བཅས་ཀྱིས་ ལག་ལེན་འཐབ་མི་ ཕྱི་ཁའི་ཞབས་ཏོག་གི་ མི་མང་བརྡ་དོན་དང་ ཨེབ་ཀྱི་ ལག་ལེན་ཚུ་ ཞིབ་དཔྱད་འབད་དེ་, བརྡ་དོན་ འཛིན་སྐྱོང་འབད་ཐངས་ལུ་ བསྒྱུར་བཅོས་སྦོམ་འགྱོ་བ་ཅིན་, དགོས་མཁོ་དང་བསྟུན་ཏེ་ སྲིད་བྱུས་འདི་, ཨེབ་ནང་གི་ འགྲེལ་བཤད་, དང་ སྡིངས་ཆ་རེ་རེའི་ནང་གི་ གནད་སྡུད་ གསལ་སྟོན་བརྡ་དོན་ཚུ་ དུས་མཐུན་བཟོ་ནི་ཨིན། དེ་མ་ཚད་, ཆ་གནས་ཡོད་པའི་ ཁྲིམས་དང་ སྡིངས་ཆའི་སྒྲིག་ལམ་དང་འཁྲིལ་ཏེ་, དགོས་མཁོ་ཡོད་པའི་ གསལ་བསྒྲགས་, གནང་བ་ལེན་ནི་ དང་ ཐབས་བྱུས་གཞན་ཚུ་ བསྟར་སྤྱོད་འབད་ནི་ཨིན།</p>
-        <p>ཕྱི་ཁའི་ཞབས་ཏོག་ བསྒྱུར་བཅོས་འགྱོ་བའི་ རྒྱུ་མཚན་གྱིས་ འགྲེལ་བཤད་གསརཔ་ ཡང་ན་ ལག་ལེན་པ་ལས་ གནང་བ་ལེན་དགོ་པ་ཅིན་, དགོས་མཁོ་ཡོད་པའི་ ལཱ་ཚུ་ འབད་ཚར་བའི་ཤུལ་ལས་ ཁྱད་ཆོས་དེ་ བྱིན་ནི་ཨིན། བསྒྱུར་བཅོས་འབད་མི་ འཛིན་སྐྱོང་འདི་ ལག་ལེན་མ་འཐབ་པའི་ཧེ་མ་ དགོས་མཁོ་ཡོད་པའི་ལཱ་ཚུ་ མཇུག་བསྡུ་མ་ཚུགས་པ་ཅིན་, ཁྱད་ཆོས་དེ་ བྱིན་ནི་ བཀག་བཞག་ནི་ ཡང་ན་ ཚད་འཛིན་འབད་ནི་ཡོད།</p>
-        <p>ཕྱི་ཁའི་ཞབས་ཏོག་ནང་ བརྡ་དོན་ འཛིན་སྐྱོང་འབད་ཐངས་ཀྱི་སྐོར་ལས་, བྱིན་མི་རེ་རེ་གིས་ དཔེ་སྐྲུན་འབད་མི་ ཡིག་ཆ་ཚུ་ལུ་ གཟིགས་གནང་:</p>
-        <ul>
-            <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
-            <li>Google AdMob (Google Mobile Ads SDK) data disclosure: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
-            <li>Firebase privacy information: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
-        </ul>
-        <p>ཕྱི་ཁའི་ཡིག་ཆ་འདི་ཚུ་ བྱིན་མི་རེ་རེ་གིས་ བརྡ་དོན་ ག་དེ་སྦེ་ འཛིན་སྐྱོང་འཐབ་ཨིན་ན་ འགྲེལ་བཤད་རྐྱབ་ཨིནམ་དང་, ང་བཅས་ཀྱི་ ཨེབ་ནང་ བརྡ་དོན་ བསྡུ་ལེན་, ལག་ལེན་, གཏོང་ལེན་ དང་ རུབ་སྤྱོད་འབད་ཐངས་ཚུ་ སྲིད་བྱུས་འདི་དང་ དགོས་མཁོ་དང་བསྟུན་པའི་ ཨེབ་ནང་གི་ འགྲེལ་བཤད་དང་འཁྲིལ་ཏེ་ འཛིན་སྐྱོང་འཐབ་ཨིན།</p>
-
-        <h3>9. སྒེར་གསང་སྲིད་བྱུས་ལུ་ བསྒྱུར་བཅོས།</h3>
-        <p>ཁྲིམས་བསྒྱུར་བཅོས་ ཡང་ན་ ཨེབ་ཀྱི་ཁྱད་ཆོས་ བསྒྱུར་བཅོས་འགྱོ་བའི་སྐབས་, དགོས་མཁོ་དང་བསྟུན་ཏེ་ སྲིད་བྱུས་འདི་ ལེགས་བཅོས་འབད་ནི་ཡོད། བསྒྱུར་བཅོས་སྦོམ་འགྱོ་བ་ཅིན་, ང་བཅས་ཀྱིས་ ཨེབ་ནང་ ཡང་ན་ ཝེབ་སཱའིཊ་ བརྒྱུད་དེ་ ལག་ལེན་པ་ཚུ་ལུ་ དྲན་བརྡ་བྱིན་ནི་ཨིན། ལེགས་བཅོས་འབད་ཡོད་པའི་ སྲིད་བྱུས་འདི་ ཨེབ་ནང་ ཡང་ན་ ཝེབ་སཱའིཊ་ནང་ བཙུགས་པའི་སྐབས་ ཡང་ན་ གསལ་བཀོད་འབད་ཡོད་པའི་ ལག་ལེན་འཐབ་པའི་ ཚེས་གྲངས་ལས་ ནུས་པ་འཐོན་འོང་།</p>
-        <p>མཐའ་མཇུག་ དུས་མཐུན་བཟོ་ཡོད་པའི་ཚེས་གྲངས་ / ལག་ལེན་འཐབ་པའི་ཚེས་གྲངས་: སྤྱི་ལོ་ ༢༠༢༦ ཟླ་ ༡༢ ཚེས་ ༧</p>
-        
+        <h3>9. ལག་བསྟར་འགོ་འཛིན་པའི་བརྡ་དོན་དང་ འབྲེལ་བ་ དེ་ལས་འབྲེལ་ཡོད་སྲིད་བྱུས་ཚུ</h3>
+        <div class="info-box">
+            <p><strong>ལག་བསྟར་འགོ་འཛིན་པ་ / ཚོང་མཁན:</strong> Bonsai Project / 盆栽企画</p>
+            <p><strong>འབྲེལ་བ་འཐབ་སའི་གློག་འཕྲིན:</strong> <a href="mailto:bonsai.project.2026@gmail.com">bonsai.project.2026@gmail.com</a></p>
+            <p><strong>ཁྱབ་ཁོངས་གློག་རིམ་དང་ ཁྲིམས་མཐུན་གསལ་སྟོན:</strong> <a href="https://mizotan.github.io/bonsaiproject/legal.html">ཁྲིམས་ལུགས་དྲ་སྒོ་</a> (<a href="https://mizotan.github.io/bonsaiproject/legal.html#tokushoho">ཇ་པཱན་གྱི་དམིགས་བསལ་ཚོང་འབྲེལ་ཁྲིམས་ལུགས་</a>)</p>
+            <p><strong>ཞབས་ཏོག་གི་ཁྲིམས་ཡིག:</strong> <a href="https://mizotan.github.io/terms/dz_terms.html">ཞབས་ཏོག་གི་ཁྲིམས་ཡིག་ (རྫོང་ཁ་)</a> / <a href="https://mizotan.github.io/terms/">སྐད་ཡིག་ཆ་མཉམ་</a></p>
+        </div>
+        <p class="meta-date">གཞི་བཙུགས་ཚེས་གྲངས: 2026 ཟླ་ 10 ཚེས་ 16 / མཐའ་མའི་དུས་མཐུན་དང་ནུས་ཐོན་ཚེས་གྲངས: 2026 ཟླ་ 12 ཚེས་ 14</p>
         <hr>
-
         <h2>PRIVACY POLICY (English)</h2>
-        <p>Bonsai Project / 盆栽企画 ("we") sets forth this Privacy Policy regarding the handling of user information across all applications ("Apps") developed and provided by us. (For the specific list of target applications, please refer to the <a href="index.html">main page</a>).</p>
+        <p>Bonsai Project / 盆栽企画 ("we," "us," or "our") sets forth this Privacy Policy ("Policy") regarding the handling of user information across our ad-supported and in-app-purchase-enabled smartphone applications ("Apps"). For the specific list of Apps covered by this Policy, please refer to our <a href="https://mizotan.github.io/bonsaiproject/legal.html">Legal Portal</a>.</p>
 
-        <h3>1. Information Collection and Purpose</h3>
+        <h3>1. Applicability and Governing Language</h3>
+        <p>This Policy applies to all users of the Apps. The <a href="ja_privacy.html">Japanese version of this Policy</a> is the authoritative version. If there is any inconsistency or difference in interpretation between the Japanese version and any translated version, the Japanese version shall prevail in all respects.</p>
+
+        <h3>2. Information Collection by Us and Third-Party Sharing</h3>
+        <p>We do not directly collect, obtain, or store on our own servers any information that directly identifies you, such as your name, address, or contact details. Our Apps do not require account registration, and media files or app data stored locally on your device can be managed and deleted by you at any time.</p>
+        <p>Except as required by law, we do not share or provide any personal information directly obtained by us to third parties. (For automatic data collection and transmission by third-party SDKs for advertising, billing, and analytics, please refer to Sections 4 and 7.)</p>
+
+        <h3>3. Device Permissions, AI Features, and User-to-User Communication (Applicable Apps Only)</h3>
         <ul>
-            <li><strong>Device Identifiers (Apps with Ads):</strong> Third-party ad services (such as Google AdMob) may automatically collect advertising IDs (e.g., AAID) to deliver personalized ads and measure performance. This data does not identify you personally.</li>
-            <li><strong>Camera and Microphone Permissions (Applicable Apps Only):</strong> In Apps that include camera or microphone features, permissions are used solely for in-app video analysis, special effects, and recording. Apps that do not require these features do not access your camera or microphone. All data is processed locally on your device and is never uploaded to our servers.</li>
+            <li><strong>Camera and Microphone Permissions:</strong> In Apps that include camera or microphone features, these permissions are used solely for in-app video analysis, special effects, and recording. Apps that do not require these features do not access your camera or microphone.</li>
+            <li><strong>AI and Machine Learning Features:</strong> In Apps that include features using machine learning or AI technologies such as MediaPipe, we may analyze and process input data—such as camera images, video, audio, and text—on your device to the extent necessary to provide the feature. For features processed entirely on your device, input data and analysis results are not sent to our servers. If we provide a feature that uses a cloud-based AI service and processes all or part of the input data on an external server, we will provide the necessary information in advance—including the data to be sent, the recipient, and the purpose of use—through in-app explanations or this Policy.</li>
+            <li><strong>User-to-User Communication and Sharing Features:</strong> In Apps that include features allowing users to exchange or share information with other users via the internet or device communication functions (such as Wi-Fi, Bluetooth, near-field communication, or OS sharing features), data may be transmitted based on the user's own actions. We do not permanently store such shared data on our servers. When using sharing features, please avoid sending personal or confidential information unintentionally.</li>
         </ul>
 
-        <h3>2. Sharing, Encryption, and Deletion</h3>
-        <ul>
-            <li><strong>Third-Party Sharing:</strong> We do not share personal data with third parties except as required by law.</li>
-            <li><strong>Data Security:</strong> Data transmitted via ad SDKs is encrypted in transit using secure protocols (HTTPS).</li>
-            <li><strong>Data Deletion:</strong> Our Apps do not require account registration and store no user data on our servers. On-device media files or app data can be managed and deleted by the user at any time.</li>
-        </ul>
+        <h3>4. Third-Party SDKs for Advertising, Analytics, and In-App Purchases (Applicable Apps Only)</h3>
+        <p>To deliver ads (including banner ads, interstitial ads, and rewarded ads that grant temporary feature unlocks), improve app quality, fix bugs, perform statistical analysis, and process in-app purchases, our Apps may use third-party SDKs provided by Google LLC and other providers (such as Google AdMob, Google Play Billing, and Firebase).</p>
+        <p>These third-party SDKs may automatically collect and transmit advertising identifiers (e.g., AAID), device information, app information, usage statistics, operation logs, crash data, and diagnostic information to deliver and measure ads, prevent fraud, analyze errors, and process payments. Data transmitted via SDKs is encrypted in transit using secure protocols such as HTTPS.</p>
+        <p>Because we cannot fully inspect or control the exact methods and data items collected and used internally by third-party SDKs, such processing is governed by each provider's published privacy policy and data disclosures (see the official links in Section 7).</p>
+        <p>You can disable personalized ads through your device settings (Settings &gt; Google &gt; Ads). If a privacy protection setting provided by your device or platform (such as a do-not-track setting) is detected, we respect that setting and restrict data collection as appropriate.</p>
+        <p>In Apps that offer in-app purchases, we offer <strong>only one-time, non-consumable purchases</strong> (such as ad removal or feature unlocks); we do not offer recurring subscriptions, automatic renewals, or randomized/gacha-style purchases. Payment status information is processed through Google Play's billing system (Google Play Billing) to handle purchases, verify purchase history and licenses, restore purchases, and check refund or cancellation status. Verified purchase status is cached locally on your device (such as in local storage) so that ad-free status and unlocked features remain available offline, and is automatically synchronized with Google Play when launching or resuming the App while online. While an ad-free purchase is active, ads are not displayed. We never directly obtain or store your credit card or bank account information.</p>
 
-        <h3>3. Disclaimer</h3>
-        <p>We assume no liability for any damages or disadvantages arising from the use of our Apps. All Apps are provided strictly for entertainment purposes.</p>
+        <h3>5. Users in the European Economic Area (EEA) and the United Kingdom</h3>
+        <p>For users residing in the EEA and the United Kingdom, we manage consent for ad delivery and data processing in accordance with applicable data protection laws (such as the GDPR), including through the use of the Google User Messaging Platform (UMP) SDK or similar tools. You may withdraw or change your consent at any time through the App or your device settings.</p>
 
-        <h3>4. Contact</h3>
-        <p>For inquiries, please contact: bonsai.project.2026@gmail.com</p>
-        
-        <hr style="margin: 30px 0; border: 0; border-top: 1px solid #00ff33;">
+        <h3>6. Changes to External Services and Their Policies</h3>
+        <p>For the AI technologies, SDKs, advertising services, billing services, analytics services, and other external services we use, the handling of information may change when the provider updates its specifications, features, data collection/transmission methods, terms of service, or privacy policy. We review providers' published information and our App implementations, and if a material change occurs, we update this Policy, in-app explanations, and platform data disclosures as necessary, and provide notices or obtain consent as required by applicable laws and platform rules. If we cannot complete the necessary steps before a changed practice takes effect, we may suspend or restrict the relevant feature.</p>
 
-        <h3>■ Supplementary Provisions</h3>
-        <p>The following provisions supplement the sections above and apply only to Apps that include the relevant features.</p>
-
-        <h3>5. Usage Analytics and Payment Management (Applicable Apps Only)</h3>
-        <p>In Apps that display ads, the SDK of our third-party ad service provider, Google LLC (Google AdMob), may automatically collect advertising identifiers (e.g., AAID) and device information. In addition, to improve app quality, fix bugs, and perform statistical analysis of usage, we may collect app operation logs and crash data through data collection modules provided by Google (such as Firebase). This information is not linked to information that directly identifies you, such as your name or contact details, and is used solely to display ads and to measure and improve app performance.</p>
-        <p>You can disable personalized ads through your device settings (Settings &gt; Google &gt; Ads). If a privacy protection setting provided by your device or platform (such as a do-not-track setting) is detected, we will respect that setting and restrict data collection as appropriate. For details, please refer to Google’s Privacy Policy.</p>
-        <p>In Apps that offer in-app purchases (such as one-time, non-consumable purchases for ad removal or feature unlocks), we process payment status information through Google Play's billing system (Google Play Billing) to handle purchases, verify purchase history and licenses, restore purchases, and check refund or cancellation status. Verified purchase status is cached locally on your device (such as in local storage) so that ad-free status and unlocked features remain available offline, and is automatically synchronized with Google Play when launching or resuming the App while online. While an ad-free purchase is active, ads are not displayed. We never directly obtain or store your credit card or bank account information.</p>
-
-        <h3>6. Data Processing in AI-Powered Features (Applicable Apps Only)</h3>
-        <p>In Apps that include features using machine learning or AI technologies such as MediaPipe, we may analyze and process input data, such as camera images, video, audio, and text, on your device to the extent necessary to provide the feature.</p>
-        <p>For features that are processed entirely on your device, the input images, video, audio, and the analysis results are not sent to our servers. However, depending on the specifications of the SDKs or external services used, device information, app information, usage statistics, diagnostic information, and similar data may be sent to the service provider for purposes such as providing the feature, updating models, measuring performance, and analyzing bugs.</p>
-        <p>If we provide a feature that uses a cloud-based AI service or similar and processes all or part of the input data on an external server, we will provide the necessary information in advance, such as the data to be sent, the recipient, and the purpose of use, through in-app explanations or this Policy.</p>
-        <p>The actual scope of data processing varies depending on the features, technologies, and settings of each App.</p>
-
-        <h3>7. Users in the European Economic Area (EEA) and the United Kingdom</h3>
-        <p>For users residing in the EEA and the United Kingdom, we manage consent for ad delivery and data processing in accordance with applicable data protection laws (such as the GDPR), including through the use of the Google User Messaging Platform (UMP) SDK or similar tools. You may withdraw or change your consent at any time through the app or your device settings.</p>
-
-        <h3>8. Changes to External Services and Their Policies</h3>
-        <p>For the AI technologies, SDKs, advertising services, analytics services, and other external services we use, the handling of information may change when the provider changes its specifications, features, methods of collecting, processing, or transmitting data, terms of service, or privacy policy.</p>
-        <p>We review the publicly available information of the external services we use as well as our App implementations. If a material change occurs in how your information is handled, we will update this Policy, in-app explanations, and the data disclosures on each platform as necessary. We will also provide notices, obtain consent, and take other measures as required by applicable laws and platform rules.</p>
-        <p>If a change in an external service requires new explanations or consent from users, we will take the necessary steps before providing the relevant feature. If we cannot complete the necessary steps before the changed handling takes effect, we may suspend or restrict the feature.</p>
-        <p>For how information is handled by external services, please refer to the materials published by each provider:</p>
+        <h3>7. Official Policies and Data Disclosures of External Services</h3>
+        <p>For details on how information is handled by external service providers, please refer to their official materials:</p>
         <ul>
             <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
-            <li>Google AdMob (Google Mobile Ads SDK) data disclosure: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
-            <li>Firebase privacy information: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
+            <li>Google AdMob (Google Mobile Ads SDK) Data Disclosure: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+            <li>Firebase Privacy Information: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
         </ul>
-        <p>These external materials describe how each provider handles information. How information is collected, used, transmitted, and shared in our Apps is governed by this Policy and, where applicable, in-app explanations.</p>
 
-        <h3>9. Changes to This Privacy Policy</h3>
-        <p>We may revise this Policy as necessary due to changes in laws or App specifications. If we make material changes, we will notify users through the app or our website. The revised Policy takes effect when it is posted in the app or on the website, or on the effective date specified.</p>
-        <p>Last updated / Effective date: December 7, 2026</p>
+        <h3>8. Changes to This Privacy Policy</h3>
+        <p>We may revise this Policy as necessary due to changes in laws or App specifications. If we make material changes, we will notify users in advance through the App or our website. The revised Policy takes effect when posted in the App or on our website, or on the effective date specified.</p>
+
+        <h3>9. Operator Information, Contact, and Related Policies</h3>
+        <div class="info-box">
+            <p><strong>Operator / Seller:</strong> Bonsai Project / 盆栽企画</p>
+            <p><strong>Contact Email:</strong> <a href="mailto:bonsai.project.2026@gmail.com">bonsai.project.2026@gmail.com</a></p>
+            <p><strong>Target Applications &amp; Statutory Disclosures:</strong> <a href="https://mizotan.github.io/bonsaiproject/legal.html">Legal Portal</a> (<a href="https://mizotan.github.io/bonsaiproject/legal.html#tokushoho">Act on Specified Commercial Transactions</a>)</p>
+            <p><strong>Terms of Service:</strong> <a href="https://mizotan.github.io/terms/dz_terms.html">Terms of Service (English)</a> / <a href="https://mizotan.github.io/terms/">All Languages</a></p>
+        </div>
+        <p class="meta-date">Established: October 16, 2026 / Last Updated &amp; Effective: December 14, 2026</p>
     </div>
+
 </div>
 </body>
 </html>
